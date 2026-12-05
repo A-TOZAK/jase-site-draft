@@ -2,133 +2,242 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【デザイン案】お問い合わせ｜日本外科教育学会</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="日本外科教育学会へのお問い合わせのページです。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<!-- ロゴの帯の和文（明朝・仮置き）。使う字だけを読みこむ -->
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E6%97%A5%E6%9C%AC%E5%A4%96%E7%A7%91%E6%95%99%E8%82%B2%E5%AD%A6%E4%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="draft-tools/memo.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>お問い合わせ｜日本外科教育学会</title>
+<link rel="icon" href="img/e6a2cabc25a3a80f78fa31e66cca582f.png">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<style>body{background:#EEF1F5}</style>
 </head>
-<body data-page="お問い合わせ">
+<body>
+<div style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; background: #EEF1F5; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em">
 
-<!-- 帯・お知らせの帯・ヘッダー・フッターは index.html から tools/parts.py で写す。ここでは直さない -->
-<!-- part:bar -->
-<!-- 下書きの帯：公開する本番では、この帯と draft-tools/ と robots の行を外す -->
-<div class="dm-bar dm-ui" data-version="v6" data-date="2026-11-07">
-<p><b>デザイン案 v6</b><span class="dm-date">2026年11月7日</span><span class="dm-warn">公式サイトではありません。申込や規程のリンクは、今の学会サイトにつないでいます。</span></p>
-<button type="button" class="dm-toggle" aria-pressed="false">気になる所をメモ<span class="dm-count"></span></button>
-</div>
-<!-- /part:bar -->
-<!-- part:notice -->
-<div class="notice" data-sec="重要なお知らせの帯" role="region" aria-label="重要なお知らせ">
-<div class="wrap"><b>重要</b><span>McGill 外科教育スカラーシップ 2027年度の募集は、2026年10月31日で締め切りました。<a href="scholarship.html">くわしく</a></span></div>
-</div>
-<!-- /part:notice -->
-<!-- part:header -->
-<!-- ロゴの帯：両側に紋章（白い方のB）、間に学会名。どちらも2026年11月7日に届いた正式なロゴ（JASE_logo3_B）から切り出した画像 -->
-<div class="banner" data-sec="ロゴの帯">
-<div class="wrap">
-<a class="lockup" href="index.html" aria-label="日本外科教育学会 トップへ">
-<img src="img/jase_seal.png" alt="日本外科教育学会の紋章">
-<img class="wordmark" src="img/jase_wordmark.png" alt="" width="389" height="56">
-<img src="img/jase_seal.png" alt="">
+
+
+<div class="jase-hd" style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(20, 30, 74, 0.10)">
+<div class="jase-hd-band" style="background: #141E4A; color: #F4F6FA">
+<div class="jase-hd-band-in" style="max-width: 1280px; margin: 0 auto; padding: 6px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; min-height: 56px; box-sizing: border-box">
+<a href="workshops.html" class="jase-hd-notice" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; color: #F4F6FA; text-decoration: none; font-size: 13px; line-height: 1.6">
+<span class="jase-hd-pill" style="background: #B00818; color: #FFFFFF; font-weight: 700; padding: 1px 10px; border-radius: 999px">受付中</span>
+<span style="word-break: auto-phrase">外科指導医のためのワークショップ（<span style="white-space: nowrap"><span style="white-space: nowrap">2027年2月20日</span>〜23日</span>）の申込を受け付けています</span>
 </a>
+<div class="jase-hd-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(8px, 1.4cqw, 12px); margin-left: auto">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(244, 246, 250, 0.6); box-sizing: border-box; color: #F4F6FA; text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap">会員マイページ</a>
+<a href="join.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 0 0 2px rgba(216, 168, 56, 0.35)">入会のご案内</a>
 </div>
 </div>
-<header class="hd" data-sec="メニュー">
-<div class="wrap">
-<a class="mini" href="index.html" aria-label="日本外科教育学会 トップへ" tabindex="-1"><img src="img/jase_seal.png" alt=""></a>
-<nav class="gnav" aria-label="メインメニュー">
-<a href="summit.html"><b>Summit</b><span>学術集会</span></a>
-<a href="workshops.html"><b>Workshops</b><span>講習会</span></a>
-<a href="scholarship.html"><b>Scholarship</b><span>留学奨学金</span></a>
-<a href="library.html"><b>Library</b><span>教材と動画</span></a>
-<a href="news.html"><b>News</b><span>お知らせ</span></a>
-<a href="about.html"><b>About</b><span>学会について</span></a>
-<a class="sp-only ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ</a>
+</div>
+<header class="jase-hd-bar" style="background: #FFFFFF">
+<div class="jase-hd-bar-in" style="max-width: 1280px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; justify-content: space-between">
+<a href="index.html" aria-label="日本外科教育学会 トップへ" class="jase-hd-logo" style="display: flex; align-items: center; gap: clamp(6px, 1.6cqw, 12px); text-decoration: none; min-height: 44px; min-width: 0; flex: 0 1 auto">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+<img src="img/8ccee2c33425c112ead936ffb0c35d6e.png" alt="日本外科教育学会 Japanese Association for Surgical Education" class="jase-hd-name" style="width: clamp(170px, 48cqw, 290px); height: auto; display: block; flex: none">
+<img src="img/9de59560fb741565592b8ca8d095014a.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+</a>
+<details class="jase-hd-menu" style="display: none">
+<summary class="jase-hd-menu-btn"><span class="jase-hd-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="jase-hd-menu-open">メニュー</span><span class="jase-hd-menu-close">閉じる</span></summary>
+</details>
+<nav aria-label="メインメニュー" class="jase-hd-nav" style="flex: 0 1 auto; min-width: 0">
+<div class="jase-hd-nav-list" style="display: flex; flex-wrap: wrap; gap: 0 36px; justify-content: flex-end; white-space: nowrap">
+
+<a href="summit.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Summit</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学術集会</span>
+</a>
+
+<a href="workshops.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Workshops</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">講習会</span>
+</a>
+
+<a href="scholarship.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Scholarship</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">留学奨学金</span>
+</a>
+
+<a href="library.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Contents</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">教材・ツール</span>
+</a>
+
+<a href="news.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">News</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">お知らせ</span>
+</a>
+
+<a href="about.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">About</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学会<span style="white-space: nowrap">について</span></span>
+</a>
+
+</div>
+<div class="jase-hd-nav-actions" style="display: none">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" class="jase-hd-nav-mypage">会員マイページ</a>
+<a href="join.html" class="jase-hd-nav-join">入会のご案内</a>
+</div>
 </nav>
-<div class="acts">
-<a class="btn join" href="join.html">入会のご案内</a>
-<a class="btn my" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener"><span>会員マイページ ↗</span><small>会費・参加費のお支払い</small></a>
-<button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><i></i></button>
-</div>
 </div>
 </header>
-<!-- /part:header -->
-
-<main>
-<section class="ph" data-sec="ページの見出し">
-<div class="wrap">
-<nav class="crumb" aria-label="現在地"><a href="index.html">トップ</a><i>›</i><span>お問い合わせ</span></nav>
-<div class="ph-body has-side">
-<div class="ph-main">
-<p class="ph-en">Contact</p>
-<h1>お問い合わせ<small>Contact JASE</small></h1>
-<p class="ph-lead phrase">学会へのお問い合わせは、下のフォームからお送りください。返事は、事務局からメールでお送りします。</p>
 </div>
-<aside class="ph-side ph-card" aria-label="学会の連絡先">
-<p class="kind">CONTACT</p>
-<p class="ja">一般社団法人 日本外科教育学会 事務局</p>
-<dl><dt>住所</dt><dd>〒104-0044 東京都中央区明石町9-1</dd><dt>メール</dt><dd><a href="mailto:contact@surgicaleducation.jp">contact@surgicaleducation.jp</a></dd></dl>
-<a class="go" href="https://surgicaleducation.jp/form.php" target="_blank" rel="noopener">今のお問い合わせフォーム</a>
+
+
+<section aria-labelledby="ct-h" style="padding: 24px 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); justify-content: center; display: flex; flex-direction: column; gap: 16px">
+<nav aria-label="パンくずリスト" style="font-size: 13px; color: #4A5262; display: flex; gap: 8px; align-items: center"><a href="index.html" style="color: #203070; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">トップ</a><span aria-hidden="true">›</span><span><span style="white-space: nowrap">お問い合わせ</span></span></nav>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Contact</div>
+<h1 id="ct-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(36px, 4cqw, 54px); line-height: 1.3; color: #203070; word-break: auto-phrase"><span style="white-space: nowrap">お問い合わせ</span></h1>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #203070; text-wrap: pretty">Contact JASE</p>
+<p style="margin: 0; max-width: 34em; font-size: 16px; line-height: 1.95; text-wrap: pretty"><span style="white-space: nowrap">お問い合わせ</span>は、内容に合った窓口のフォームからお送りください。返事は、事務局からメールでお送りします。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px">
+<a href="#before" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">先にご覧ください</a>
+<a href="#form" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">窓口ごとのフォーム</a>
+</div>
+</div>
+<aside aria-label="事務局の連絡先" style="flex: 1 1 360px; min-width: 0; position: relative; overflow: hidden; isolation: isolate; background: #141E4A; color: #F4F6FA; padding: 32px 32px 36px; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; border-radius: 20px; overflow: hidden">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" style="position: absolute; right: -22%; bottom: -24%; width: 92%; height: auto; opacity: 0.16; z-index: -1; pointer-events: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #D8A838; text-transform: uppercase">Office</span>
+<p style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; line-height: 1.6; word-break: auto-phrase; text-wrap: pretty">一般社団法人 日本外科教育学会　<span style="white-space: nowrap">事務局</span></p>
+<dl style="margin: 4px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; font-size: 15px; line-height: 1.7; border-top: 1px solid rgba(244, 246, 250, 0.25); padding-top: 16px">
+<dt style="color: rgba(244, 246, 250, 0.75)">住所</dt><dd style="margin: 0; word-break: auto-phrase"><span style="white-space: nowrap">〒<span style="white-space: nowrap">104-0044</span></span> 東京都中央区明石町<span style="white-space: nowrap">9-1</span></dd>
+</dl>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: rgba(244, 246, 250, 0.86); text-wrap: pretty"><span style="white-space: nowrap">お問い合わせ</span>は、窓口ごとのフォームで受け付けます。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+<a href="#form" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 15px; font-weight: 700; border-radius: 999px">窓口ごとのフォームへ</a>
+</div>
 </aside>
 </div>
-</div>
 </section>
 
-<section class="sec" id="first" data-sec="先に見てほしいところ">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Before You Ask</span><h2>先にこちらをご覧ください</h2></div></div>
-<div class="cards3">
-<a class="card" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener"><p class="h3">講習会の申込と、会費・参加費の支払い</p><p>会員マイページから手続きできます。</p><span class="go">会員マイページへ</span></a>
-<a class="card" href="join.html"><p class="h3">入会の手続き</p><p>会員の種類、年会費、入会の流れを載せています。</p><span class="go">入会のご案内へ</span></a>
-<a class="card" href="summit.html"><p class="h3">学術集会の参加登録と演題募集</p><p>その年の特設サイトで受け付けます。</p><span class="go">学術集会のページへ</span></a>
-</div>
-</div>
-</section>
-
-<section class="sec white" id="form" data-sec="お問い合わせのフォーム">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Form</span><h2>お問い合わせのフォーム</h2></div></div>
-<div class="now-form">
-<div><b>いまは、今の学会サイトのフォームで<span class="nw">受け付けています</span></b><p>このページのフォームは、新しいサイトの形の見本です。<span class="nw">お問い合わせは、</span>下のボタンから今のフォームでお送りください。</p></div>
-<a class="btn navy ext" href="https://surgicaleducation.jp/form.php" target="_blank" rel="noopener">今のお問い合わせフォーム</a>
-</div>
-<form class="form" data-todo="form" novalidate>
-<div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" name="name" autocomplete="name"></div>
-<div class="field"><label for="f-mail">メールアドレス<span class="req">必須</span></label><input id="f-mail" name="email" type="email" autocomplete="email"></div>
-<div class="field"><label for="f-org">ご所属</label><input id="f-org" name="org" autocomplete="organization"></div>
-<div class="field"><label for="f-kind">お問い合わせの種類<span class="req">必須</span></label><select id="f-kind" name="kind"><option>入会について</option><option>会費・参加費の支払いについて</option><option>学術集会について</option><option>講習会について</option><option>留学奨学金について</option><option>そのほか</option></select></div>
-<div class="field"><label for="f-body">お問い合わせの内容<span class="req">必須</span></label><textarea id="f-body" name="body"></textarea></div>
-<label class="check"><input type="checkbox" name="agree"><span><a href="#" data-todo="page">プライバシーポリシー</a>に同意します</span></label>
-<button class="btn navy" type="submit">送る</button>
-</form>
-<p class="mail">メールでも受け付けています。<a href="mailto:contact@surgicaleducation.jp"><b>contact@surgicaleducation.jp</b></a></p>
-<p class="dm-note dm-ui">下書きなので、このフォームからは何も送られません。本番では、迷惑メールを防ぐしくみをつけてから、事務局のメールに届くようにします。</p>
-</div>
-</section>
-</main>
-
-<!-- part:footer -->
-<footer class="ft" data-sec="フッター">
-<div class="wrap">
+<section id="before" aria-labelledby="bf-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
 <div>
-<a class="brand" href="index.html"><img src="img/jase_seal.png" alt=""><div><b>一般社団法人 日本外科教育学会</b><span>Japanese Association for Surgical Education</span></div></a>
-<address>〒104-0044 東京都中央区明石町9-1<br>contact@surgicaleducation.jp</address>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Before You Ask</div>
+<h2 id="bf-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4; word-break: auto-phrase">先にこちらをご覧ください</h2>
 </div>
-<div><h3>Site<small>サイト</small></h3><ul><li><a href="summit.html">学術集会</a></li><li><a href="workshops.html">講習会</a></li><li><a href="scholarship.html">留学奨学金</a></li><li><a href="library.html">教材と動画</a></li><li><a href="news.html">お知らせ</a></li><li><a href="about.html">学会について</a></li></ul></div>
-<div><h3>Guide<small>ご案内</small></h3><ul><li><a href="join.html">入会のご案内</a></li><li><a class="ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ </a></li><li><a href="contact.html">お問い合わせ</a></li><li><a href="#" data-todo="page">プライバシーポリシー</a></li><li><a class="ext" href="https://surgicaleducation.jp/commerce.html" target="_blank" rel="noopener">特定商取引法に基づく表記 </a></li><li><a class="ext" href="https://surgicaleducation.jp/index.html" target="_blank" rel="noopener">今の学会サイト </a></li><li><a class="ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTube </a></li></ul></div>
-</div>
-<p class="copy">© Japanese Association for Surgical Education</p>
-</footer>
-<!-- /part:footer -->
 
-<script src="site.js"></script>
-<script src="draft-tools/memo.js"></script>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
+
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">講習会の申込と、会費・参加費の支払い</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">会員マイページから手続きできます。</p>
+<span style="margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 700">会員マイページへ&nbsp;↗</span>
+</a>
+
+<a href="join.html" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">入会の手続き</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">会員の種類、年会費、入会の流れを載せています。</p>
+<span style="margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 700">入会のご案内へ</span>
+</a>
+
+<a href="summit.html" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">学術集会の参加登録と演題募集</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">その年の特設サイトで受け付けます。</p>
+<span style="margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 700">学術集会のページへ</span>
+</a>
+
+<a href="industry.html" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">企業の方の協賛のご相談</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">製品とロゴを紹介する場所と、ご相談の窓口を載せています。</p>
+<span style="margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 700">協賛のご案内へ</span>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="form" aria-labelledby="fm-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Form</div>
+<h2 id="fm-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4; word-break: auto-phrase">窓口ごとのフォーム</h2>
+<p style="margin: 6px 0 0; max-width: 40em; font-size: 15px; line-height: 1.9; text-wrap: pretty"><span style="white-space: nowrap">お問い合わせ</span>の内容に合った窓口を選んで、フォームを開いてください。担当の者から、メールでお返事します。</p>
+</div>
+<span style="border: 1px solid #5B6372; color: #4A5262; font-size: 12px; font-weight: 700; padding: 2px 12px; border-radius: 999px; max-width: 100%; box-sizing: border-box; text-wrap: balance">見本　フォームは Google フォームにする予定です</span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">入会</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">入会の手続きと、会員の種類<span style="white-space: nowrap">について</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">会費・参加費</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">年会費と参加費の支払い<span style="white-space: nowrap">について</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">学術集会</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">学術集会の参加と演題<span style="white-space: nowrap">について</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">講習会</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">講習会の内容と申込<span style="white-space: nowrap">について</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">留学奨学金</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">マギル大学への留学奨学金<span style="white-space: nowrap">について</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">協賛</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">企業の方の協賛のご相談</p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+<li style="background: #F4F6FA; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.5; color: #203070; word-break: auto-phrase">そのほか</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">上の窓口にあてはまらない<span style="white-space: nowrap">お問い合わせ</span></p>
+<a href="#" style="margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700; border-radius: 999px">フォームを開く&nbsp;↗</a>
+</li>
+</ul>
+<p style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; text-wrap: pretty">フォームでお送りいただいた内容は、<a href="#" style="color: #203070; text-decoration: underline">プライバシーポリシー</a>にそって取り扱います。</p>
+</div>
+</section>
+
+<div style="height: clamp(56px, 5cqw, 80px)"></div>
+
+
+
+<footer style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; background: #0F1838; color: #F4F6FA; padding: 56px 24px 36px; width: 100%; box-sizing: border-box; position: relative; overflow: hidden; isolation: isolate; letter-spacing: 0.03em">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -6%; bottom: -40%; width: min(36%, 420px); height: auto; opacity: 0.08; z-index: -1; pointer-events: none">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; gap: 20px; align-items: flex-start; flex: 1 1 360px; min-width: 0">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="日本外科教育学会の紋章" style="width: 72px; height: 72px; object-fit: contain; flex: none">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Shippori Mincho B1', serif; font-size: 18px; font-weight: 700">一般社団法人 <span style="white-space: nowrap">日本外科教育学会</span></div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: rgba(244, 246, 250, 0.8)">Japanese Association for Surgical Education</div>
+<div style="font-size: 14px; line-height: 1.8; color: rgba(244, 246, 250, 0.88); margin-top: 8px">〒<span style="white-space: nowrap">104-0044</span> 東京都中央区明石町<span style="white-space: nowrap">9-1</span></div>
+</div>
+</div>
+<nav aria-label="サイトの案内" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; font-size: 14px; flex: 0 1 420px">
+<a href="summit.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">学術集会</a>
+<a href="join.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">入会のご案内</a>
+<a href="workshops.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">講習会</a>
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">会員マイページ</a>
+<a href="scholarship.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">留学奨学金</a>
+<a href="contact.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center"><span><span style="white-space: nowrap">お問い合わせ</span></span></a>
+<a href="library.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center; white-space: nowrap">教材・ツール・コンテンツ</a>
+<a href="industry.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">協賛のご案内</a>
+</nav>
+</div>
+<div style="border-top: 1px solid rgba(244, 246, 250, 0.18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(244, 246, 250, 0.8)">
+<span>© Japanese Association for Surgical Education</span>
+<span style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="privacy.html#privacy" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">プライバシーポリシー</a><a href="privacy.html#tokusho" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">特定商取引法に基づく表記</a></span>
+</div>
+</div>
+</footer>
+
+
+</div>
 </body>
 </html>

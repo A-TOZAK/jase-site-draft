@@ -2,175 +2,391 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【デザイン案】学術集会｜日本外科教育学会</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="日本外科教育学会の学術集会（Surgical Education Summit）のご案内です。次の学術集会、過去の受賞演題、これまでの学術集会の一覧を載せています。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<!-- ロゴの帯の和文（明朝・仮置き）。使う字だけを読みこむ -->
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E6%97%A5%E6%9C%AC%E5%A4%96%E7%A7%91%E6%95%99%E8%82%B2%E5%AD%A6%E4%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="draft-tools/memo.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>学術集会｜日本外科教育学会</title>
+<link rel="icon" href="img/e6a2cabc25a3a80f78fa31e66cca582f.png">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<style>body{background:#EEF1F5}</style>
 </head>
-<body data-page="学術集会">
+<body>
+<div id="app"></div>
+<template id="dc-tpl">
+<div style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; background: #EEF1F5; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em">
 
-<!-- 帯・お知らせの帯・ヘッダー・フッターは index.html から tools/parts.py で写す。ここでは直さない -->
-<!-- part:bar -->
-<!-- 下書きの帯：公開する本番では、この帯と draft-tools/ と robots の行を外す -->
-<div class="dm-bar dm-ui" data-version="v6" data-date="2026-11-07">
-<p><b>デザイン案 v6</b><span class="dm-date">2026年11月7日</span><span class="dm-warn">公式サイトではありません。申込や規程のリンクは、今の学会サイトにつないでいます。</span></p>
-<button type="button" class="dm-toggle" aria-pressed="false">気になる所をメモ<span class="dm-count"></span></button>
-</div>
-<!-- /part:bar -->
-<!-- part:notice -->
-<div class="notice" data-sec="重要なお知らせの帯" role="region" aria-label="重要なお知らせ">
-<div class="wrap"><b>重要</b><span>McGill 外科教育スカラーシップ 2027年度の募集は、2026年10月31日で締め切りました。<a href="scholarship.html">くわしく</a></span></div>
-</div>
-<!-- /part:notice -->
-<!-- part:header -->
-<!-- ロゴの帯：両側に紋章（白い方のB）、間に学会名。どちらも2026年11月7日に届いた正式なロゴ（JASE_logo3_B）から切り出した画像 -->
-<div class="banner" data-sec="ロゴの帯">
-<div class="wrap">
-<a class="lockup" href="index.html" aria-label="日本外科教育学会 トップへ">
-<img src="img/jase_seal.png" alt="日本外科教育学会の紋章">
-<img class="wordmark" src="img/jase_wordmark.png" alt="" width="389" height="56">
-<img src="img/jase_seal.png" alt="">
+
+
+<div class="jase-hd" style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(20, 30, 74, 0.10)">
+<div class="jase-hd-band" style="background: #141E4A; color: #F4F6FA">
+<div class="jase-hd-band-in" style="max-width: 1280px; margin: 0 auto; padding: 6px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; min-height: 56px; box-sizing: border-box">
+<a href="workshops.html" class="jase-hd-notice" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; color: #F4F6FA; text-decoration: none; font-size: 13px; line-height: 1.6">
+<span class="jase-hd-pill" style="background: #B00818; color: #FFFFFF; font-weight: 700; padding: 1px 10px; border-radius: 999px">受付中</span>
+<span style="word-break: auto-phrase">外科指導医のためのワークショップ（<span style="white-space: nowrap"><span style="white-space: nowrap">2027年2月20日</span>〜23日</span>）の申込を受け付けています</span>
 </a>
+<div class="jase-hd-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(8px, 1.4cqw, 12px); margin-left: auto">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(244, 246, 250, 0.6); box-sizing: border-box; color: #F4F6FA; text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap">会員マイページ</a>
+<a href="join.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 0 0 2px rgba(216, 168, 56, 0.35)">入会のご案内</a>
 </div>
 </div>
-<header class="hd" data-sec="メニュー">
-<div class="wrap">
-<a class="mini" href="index.html" aria-label="日本外科教育学会 トップへ" tabindex="-1"><img src="img/jase_seal.png" alt=""></a>
-<nav class="gnav" aria-label="メインメニュー">
-<a href="summit.html" aria-current="page"><b>Summit</b><span>学術集会</span></a>
-<a href="workshops.html"><b>Workshops</b><span>講習会</span></a>
-<a href="scholarship.html"><b>Scholarship</b><span>留学奨学金</span></a>
-<a href="library.html"><b>Library</b><span>教材と動画</span></a>
-<a href="news.html"><b>News</b><span>お知らせ</span></a>
-<a href="about.html"><b>About</b><span>学会について</span></a>
-<a class="sp-only ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ</a>
+</div>
+<header class="jase-hd-bar" style="background: #FFFFFF">
+<div class="jase-hd-bar-in" style="max-width: 1280px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; justify-content: space-between">
+<a href="index.html" aria-label="日本外科教育学会 トップへ" class="jase-hd-logo" style="display: flex; align-items: center; gap: clamp(6px, 1.6cqw, 12px); text-decoration: none; min-height: 44px; min-width: 0; flex: 0 1 auto">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+<img src="img/8ccee2c33425c112ead936ffb0c35d6e.png" alt="日本外科教育学会 Japanese Association for Surgical Education" class="jase-hd-name" style="width: clamp(170px, 48cqw, 290px); height: auto; display: block; flex: none">
+<img src="img/9de59560fb741565592b8ca8d095014a.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+</a>
+<details class="jase-hd-menu" style="display: none">
+<summary class="jase-hd-menu-btn"><span class="jase-hd-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="jase-hd-menu-open">メニュー</span><span class="jase-hd-menu-close">閉じる</span></summary>
+</details>
+<nav aria-label="メインメニュー" class="jase-hd-nav" style="flex: 0 1 auto; min-width: 0">
+<div class="jase-hd-nav-list" style="display: flex; flex-wrap: wrap; gap: 0 36px; justify-content: flex-end; white-space: nowrap">
+
+<a href="summit.html" aria-current="page" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid #D8A838">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Summit</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 700; color: #203070">学術集会</span>
+</a>
+
+<a href="workshops.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Workshops</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">講習会</span>
+</a>
+
+<a href="scholarship.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Scholarship</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">留学奨学金</span>
+</a>
+
+<a href="library.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Contents</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">教材・ツール</span>
+</a>
+
+<a href="news.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">News</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">お知らせ</span>
+</a>
+
+<a href="about.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">About</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学会<span style="white-space: nowrap">について</span></span>
+</a>
+
+</div>
+<div class="jase-hd-nav-actions" style="display: none">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" class="jase-hd-nav-mypage">会員マイページ</a>
+<a href="join.html" class="jase-hd-nav-join">入会のご案内</a>
+</div>
 </nav>
-<div class="acts">
-<a class="btn join" href="join.html">入会のご案内</a>
-<a class="btn my" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener"><span>会員マイページ ↗</span><small>会費・参加費のお支払い</small></a>
-<button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><i></i></button>
-</div>
 </div>
 </header>
-<!-- /part:header -->
+</div>
 
-<main>
-<section class="ph" data-sec="ページの見出し">
-<div class="wrap">
-<nav class="crumb" aria-label="現在地"><a href="index.html">トップ</a><i>›</i><span>学術集会</span></nav>
-<div class="ph-body has-side">
-<div class="ph-main">
-<p class="ph-en">Summit</p>
-<h1>学術集会<small>Surgical Education Summit（SES）</small></h1>
-<p class="ph-lead phrase">年に1回、外科教育の研究と実践を持ち寄る集まりです。2014年に北海道夕張市で始まり、2026年の名古屋で13回目を迎えました。</p>
+
+<section aria-labelledby="summit-h" style="padding: 24px 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); justify-content: center; display: flex; flex-direction: column; gap: 16px">
+<nav aria-label="パンくずリスト" style="font-size: 13px; color: #4A5262; display: flex; gap: 8px; align-items: center"><a href="index.html" style="color: #203070; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">トップ</a><span aria-hidden="true">›</span><span>学術集会</span></nav>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Summit</div>
+<h1 id="summit-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(36px, 4cqw, 54px); line-height: 1.3; color: #203070">学術集会</h1>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #203070; word-break: auto-phrase; text-wrap: pretty"><span style="white-space: nowrap">Surgical Education Summit</span>（SES）</p>
+<p style="margin: 0; max-width: 34em; font-size: 16px; line-height: 1.95; text-wrap: pretty">年に1回、外科教育の研究と実践を持ち寄る集まりです。2014年に<span style="white-space: nowrap">北海道夕張市</span>で始まり、2026年の名古屋で13回目を迎えました。</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px">
+<a href="#next" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">次の学術集会</a>
+<a href="#awards" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">過去の受賞演題</a>
+<a href="#archive" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">これまでの学術集会</a>
 </div>
-<aside class="ph-side ph-card" aria-label="次の学術集会のあらまし">
-<p class="kind">NEXT SUMMIT<span class="st soon">受付前</span></p>
-<p class="big">SES 2027</p>
-<p class="ja">第14回 学術集会</p>
-<dl><dt>日程</dt><dd>調整中</dd><dt>会場</dt><dd>調整中</dd><dt>参加費</dt><dd>調整中</dd></dl>
-<a class="go" href="#next">次の学術集会のくわしい案内へ</a>
-</aside>
 </div>
-<nav class="toc" aria-label="このページの中"><a href="#next">次の学術集会</a><a href="#awards">過去の受賞演題</a><a href="#archive">これまでの学術集会</a></nav>
+<figure aria-label="学術集会の集合写真" style="flex: 1 1 440px; min-width: 0; min-height: 380px; margin: 0; position: relative; overflow: hidden; isolation: isolate; background: #141E4A; color: #F4F6FA; box-sizing: border-box; border-radius: 20px; display: flex; flex-direction: column; justify-content: flex-end">
+<img src="img/df5c5d9bcfa546aba0184480390953a2.jpg" alt="第12回学術集会の参加者の集合写真" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 30, 74, 0) 35%, rgba(20, 30, 74, 0.88) 100%); z-index: -1"></div>
+<figcaption style="padding: 28px 32px 30px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #D8A838; text-transform: uppercase">Surgical Education Summit</span>
+<span style="font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; line-height: 1.5; word-break: auto-phrase; text-wrap: pretty">全国から、外科教育に<span style="white-space: nowrap">取り組む人が</span>集まります</span>
+<span style="font-size: 13px; color: rgba(244, 246, 250, 0.85)"><span style="white-space: nowrap">第12回</span>（<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; font-variant-numeric: lining-nums">2025</span>年・京都）の集合写真</span>
+</figcaption>
+</figure>
 </div>
 </section>
 
-<section class="sec" id="next" data-sec="次の学術集会">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Next Summit</span><h2>次の学術集会</h2></div></div>
-<div class="next-box">
-<div class="fill photo">その年の大会のポスターか写真の席です</div>
+<section id="next" aria-labelledby="next-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border: 3px solid #B00818; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px">
 <div>
-<p class="kicker">SES 2027　<span class="st soon">受付前</span></p>
-<h3>第14回 学術集会</h3>
-<p class="sub">The 14th Surgical Education Summit</p>
-<dl class="facts">
-<dt>日程</dt><dd><span class="tbd">調整中</span></dd>
-<dt>会場</dt><dd><span class="tbd">調整中</span></dd>
-<dt>大会長</dt><dd><span class="tbd">調整中</span></dd>
-<dt>参加できる人</dt><dd>会員でなくても参加できます。医学生と研修医の参加のしかたは<span class="tbd">確認中</span>です。</dd>
-<dt>参加費</dt><dd><span class="tbd">調整中</span></dd>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #B00818; text-transform: uppercase">Next Summit</div>
+<h2 id="next-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">次の学術集会</h2>
+</div>
+<span style="background: #B00818; color: #FFFFFF; font-size: 15px; font-weight: 700; padding: 6px 18px; border-radius: 999px; white-space: nowrap"><span style="white-space: nowrap">2027年9月3日</span>・4日　長崎</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: stretch">
+<div style="flex: 1 1 360px; min-width: 0; max-height: 620px; overflow: hidden; background: #F4F6FA; border-radius: 20px; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box">
+<img src="img/eabf419f2b5801b99a633f52cd391582.jpg" alt="第14回学術集会のポスター。テーマは如己育人。2027年9月3日から4日、長崎大学医学部坂本キャンパス良順会館" style="width: auto; height: 100%; max-height: 580px; max-width: 100%; object-fit: contain; display: block; border-radius: 8px">
+</div>
+<div style="flex: 1.3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #8A6A1C; font-variant-numeric: lining-nums">SES 2027</span>
+<span style="border: 1px solid #5B6372; color: #4A5262; font-size: 13px; font-weight: 700; padding: 1px 12px; border-radius: 999px">受付前</span>
+</div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(24px, 2.4cqw, 30px); color: #203070; line-height: 1.4; word-break: auto-phrase"><span style="white-space: nowrap">第14回</span> 学術集会</h3>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: #203070; text-wrap: pretty">The 14th Surgical Education Summit</p>
+<dl class="jase-dl-stack" style="margin: 6px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 0 20px; font-size: 15px; line-height: 1.8; word-break: auto-phrase">
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; padding: 12px 0">テーマ</dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; padding: 12px 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 18px; color: #203070">如己育人</dd>
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; padding: 12px 0">日程</dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; padding: 12px 0"><span style="white-space: nowrap">2027年9月3日（金）</span>・<span style="white-space: nowrap">4日（土）</span></dd>
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; padding: 12px 0">会場</dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; padding: 12px 0">長崎大学医学部 坂本キャンパス 良順会館</dd>
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; padding: 12px 0">大会長</dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; padding: 12px 0">山根 裕介（佐世保市総合医療センター 外科）</dd>
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; padding: 12px 0"><span style="white-space: nowrap">参加できる人</span></dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; padding: 12px 0">会員でなくても参加できます。医学生と研修医の参加のしかたは<span style="white-space: nowrap">[確認中]</span>です。</dd>
+<dt style="color: #4A5262; border-top: 1px solid #DDE3EC; border-bottom: 1px solid #DDE3EC; padding: 12px 0">参加費</dt><dd style="margin: 0; border-top: 1px solid #DDE3EC; border-bottom: 1px solid #DDE3EC; padding: 12px 0">調整中</dd>
 </dl>
-<div class="btns"><span class="btn off">第14回の特設サイトは準備中です</span><a class="btn line ext" href="https://surgicaleducation.jp/SES2026/" target="_blank" rel="noopener" style="color:var(--navy)">第13回の特設サイト</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+<a href="https://www.surgicaleducation.jp/SES2027/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #B00818; color: #FFFFFF; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px"><span><span style="white-space: nowrap">第14回</span>の特設サイト&nbsp;↗</span></a>
 </div>
 </div>
-<div class="join-note">
-<div><b>会員の方は、参加費が割引となります</b><p>学術集会の参加のみの場合は、本学会への入会は不要です。会員は、筆頭演者として発表できます。会員料金で申し込むときの入会の締切は<span class="tbd">確認中</span>です。</p></div>
-<a class="btn join" href="join.html">入会のご案内</a>
 </div>
-<p class="dm-note dm-ui">参加登録と演題募集は、毎年、運営会社が作る特設サイトで受け付けます。特設サイトの側にも、学会のトップへ戻るリンクと、申込の画面の近くに入会の案内を入れてもらいます。</p>
+
+<div style="background: #F4F6FA; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; border-radius: 16px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; color: #203070; word-break: auto-phrase; text-wrap: pretty">会員の方は、参加費が割引となります</p>
+<p class="jase-prose" style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">学術集会の参加のみの場合は、本学会への入会は不要です。会員は、筆頭演者<span style="white-space: nowrap">として</span>発表できます。メディカルスタッフ、卒後6年未満の医師、医学生、大学院生<span style="white-space: nowrap">について</span>は非会員でも応募いただけます。会員料金で申し込むときの入会の締切は<span style="white-space: nowrap">[確認中]</span>です。</p>
+</div>
+<a href="join.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #203070; color: #FFFFFF; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px">入会のご案内</a>
+</div>
 </div>
 </section>
 
-<section class="sec white" id="awards" data-sec="過去の受賞演題">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Past Awards</span><h2>過去の受賞演題</h2></div><a class="link ext" href="https://surgicaleducation.jp/SES2026/" target="_blank" rel="noopener">第13回の特設サイト</a></div>
-<p class="h3">第13回（<span class="nw">2026年</span>）</p>
-<ul class="awards">
-<li><span class="aw">最優秀演題賞</span><b>消化器外科医のバーンアウトと離職意向：外科医療の持続可能性に向けた北海道横断調査</b></li>
-<li><span class="aw">優秀演題賞</span><b>こんにゃく粉製模擬臓器の外科手技訓練における妥当性評価</b></li>
-<li><span class="aw">優秀演題賞</span><b>高頻度で認知過負荷を誘発する鏡視下シミュレーションモデルの構築</b></li>
-<li><span class="aw">最優秀レジデント演題賞</span><b>デジタルイラストレーション（DI）による手術記録は外科修練を変えるか</b></li>
-<li><span class="aw">最優秀学生演題賞</span><b>外科志向医学生の学生コミュニティへのニーズに関する検討：日本外科系学生連合アンケート調査</b></li>
-<li><span class="aw">Most Impressive Award</span><b>変革の意欲は高いのに改革が進まない：日本外科教育の障壁構造を示す横断調査</b></li>
-<li><span class="aw">優秀ポスター賞</span><b>特設サイトをご覧ください</b></li>
-</ul>
-<p class="tbl-note">受賞した方のお名前と所属は、学会の確認のあとに入れます。</p>
-<p class="dm-note dm-ui">受賞は、今は学術集会の特設サイトにだけ載っています。学会のサイトでも毎年ここに載せ、終わった回の受賞は下の「これまでの学術集会」の表から開けるようにします。題名は、特設サイトから写しました。</p>
-</div>
-</section>
-
-<section class="sec" id="archive" data-sec="これまでの学術集会">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Archive</span><h2>これまでの学術集会</h2></div></div>
-<table class="tbl">
-<thead><tr><th scope="col">回</th><th scope="col">年</th><th scope="col">日程</th><th scope="col">会場</th><th scope="col">資料</th></tr></thead>
-<tbody>
-<tr class="latest"><th scope="row">第13回</th><td class="yr">2026</td><td data-label="日程">9月12日・13日</td><td data-label="会場">ウインクあいち（名古屋市）</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES2026/" target="_blank" rel="noopener">受賞者とプログラム </a></td></tr>
-<tr><th scope="row">第12回</th><td class="yr">2025</td><td data-label="日程">9月13日・14日</td><td data-label="会場">京都大学 藤多記念ホール</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2025.html" target="_blank" rel="noopener">受賞者とプログラム </a></td></tr>
-<tr><th scope="row">第11回</th><td class="yr">2024</td><td data-label="日程">9月7日・8日</td><td data-label="会場">北海道経済センター（札幌市）</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2024.html" target="_blank" rel="noopener">受賞者とプログラム </a></td></tr>
-<tr><th scope="row">第10回</th><td class="yr">2023</td><td data-label="日程">9月2日・3日</td><td data-label="会場">北海道経済センター（札幌市）</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2023.html" target="_blank" rel="noopener">受賞者とプログラム </a></td></tr>
-<tr><th scope="row">第9回</th><td class="yr">2022</td><td data-label="日程">9月17日・18日</td><td data-label="会場">北海道大学 学友会館フラテ（会場とWebの両方）</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2022.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第8回</th><td class="yr">2021</td><td data-label="日程">9月18日・19日</td><td data-label="会場"><span class="tbd">確認中</span></td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2021.html" target="_blank" rel="noopener">受賞者 </a></td></tr>
-<tr><th scope="row">第7回</th><td class="yr">2020</td><td data-label="日程">2021年2月27日に延期</td><td data-label="会場">オンライン</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2020.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第6回</th><td class="yr">2019</td><td data-label="日程"><span class="tbd">確認中</span></td><td data-label="会場"><span class="tbd">確認中</span></td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2019.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第5回</th><td class="yr">2018</td><td data-label="日程">7月28日・29日</td><td data-label="会場">札幌市教育文化会館</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2018.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第4回</th><td class="yr">2017</td><td data-label="日程">7月8日・9日</td><td data-label="会場">札幌市教育文化会館</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2017.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第3回</th><td class="yr">2016</td><td data-label="日程">7月9日・10日</td><td data-label="会場">札幌市教育文化会館</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2016.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第2回</th><td class="yr">2015</td><td data-label="日程">7月4日・5日</td><td data-label="会場">札幌グランドホテル</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2015.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-<tr><th scope="row">第1回</th><td class="yr">2014</td><td data-label="日程">7月26日</td><td data-label="会場">北海道夕張市（合宿の形で開きました）</td><td data-label="資料"><a class="ext" href="https://surgicaleducation.jp/SES/SES2014.html" target="_blank" rel="noopener">プログラム </a></td></tr>
-</tbody>
-</table>
-<p class="tbl-note">大会長と受賞者のお名前は、学会の確認のあとに入れます。終わった大会の様子は、<a class="more-link" href="https://surgicaleducation.jp/SES2026/" target="_blank" rel="noopener">第13回（2026年）の特設サイト ↗</a>でも見られます。</p>
-<p class="dm-note dm-ui">医学生の手技大会（GOLDEN TECH TOURNAMENT）は、主催が別の団体なので、このページから外しました。紹介するときは、各回の学術集会の特設サイトの中に置いてもらう形を考えています。</p>
-<p class="dm-note dm-ui">今のサイトでは、年ごとに13のページに分かれています。この1つの表にまとめました。資料のリンクは、いまは今のサイトの年ごとのページを開きます。日程と会場は今のサイトから写しました。</p>
-</div>
-</section>
-</main>
-
-<!-- part:footer -->
-<footer class="ft" data-sec="フッター">
-<div class="wrap">
+<section id="awards" aria-labelledby="awards-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
 <div>
-<a class="brand" href="index.html"><img src="img/jase_seal.png" alt=""><div><b>一般社団法人 日本外科教育学会</b><span>Japanese Association for Surgical Education</span></div></a>
-<address>〒104-0044 東京都中央区明石町9-1<br>contact@surgicaleducation.jp</address>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Past Awards</div>
+<h2 id="awards-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">過去の受賞演題</h2>
 </div>
-<div><h3>Site<small>サイト</small></h3><ul><li><a href="summit.html">学術集会</a></li><li><a href="workshops.html">講習会</a></li><li><a href="scholarship.html">留学奨学金</a></li><li><a href="library.html">教材と動画</a></li><li><a href="news.html">お知らせ</a></li><li><a href="about.html">学会について</a></li></ul></div>
-<div><h3>Guide<small>ご案内</small></h3><ul><li><a href="join.html">入会のご案内</a></li><li><a class="ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ </a></li><li><a href="contact.html">お問い合わせ</a></li><li><a href="#" data-todo="page">プライバシーポリシー</a></li><li><a class="ext" href="https://surgicaleducation.jp/commerce.html" target="_blank" rel="noopener">特定商取引法に基づく表記 </a></li><li><a class="ext" href="https://surgicaleducation.jp/index.html" target="_blank" rel="noopener">今の学会サイト </a></li><li><a class="ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTube </a></li></ul></div>
-</div>
-<p class="copy">© Japanese Association for Surgical Education</p>
-</footer>
-<!-- /part:footer -->
 
-<script src="site.js"></script>
-<script src="draft-tools/memo.js"></script>
+</div>
+
+<div role="group" aria-label="回を選ぶ" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
+<button type="button" onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="min-height: 44px; padding: 0 18px; border: 1px solid {{t.border}}; background: {{t.bg}}; color: {{t.color}}; font-family: 'Noto Sans JP', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px">{{t.label}}<span style="font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 500; font-variant-numeric: lining-nums">{{t.year}}</span></button>
+</sc-for>
+</div>
+
+<div style="background: #F4F6FA; border-radius: 16px; padding: clamp(24px, 3cqw, 40px)">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; border-bottom: 1px solid #DDE3EC; padding-bottom: 18px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 24px; color: #203070; word-break: auto-phrase">{{pTitle}}</h3>
+<p data-jase-prose style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; word-break: auto-phrase; text-wrap: pretty">{{pPlace}}</p>
+</div>
+
+<sc-if value="{{hasList}}" hint-placeholder-val="{{ true }}">
+<ul style="list-style: none; margin: 0; padding: 0">
+<sc-for list="{{awards}}" as="a" hint-placeholder-count="7">
+<li data-jase-prose style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 18px 0; border-bottom: 1px solid #DDE3EC">
+<span style="flex: 0 0 200px; font-size: 14px; font-weight: 700; color: #8A6A1C; word-break: auto-phrase">{{a.prize}}</span>
+<span style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<sc-if value="{{a.hasTitle}}" hint-placeholder-val="{{ true }}">
+<span style="font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 18px; line-height: 1.7; color: #1C2433; word-break: auto-phrase">{{a.title}}</span>
+</sc-if>
+<span style="font-size: 15px; line-height: 1.7; color: #4A5262; word-break: auto-phrase"><span style="font-weight: 700; color: #1C2433">{{a.name}}</span>（{{a.org}}）</span>
+</span>
+</li>
+</sc-for>
+</ul>
+
+</sc-if>
+
+<sc-if value="{{noList}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 20px 0 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">この回の受賞演題の一覧：<span style="white-space: nowrap">[確認中]</span></p>
+</sc-if>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px">
+<a href="{{pLink}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #203070">{{pLinkLabel}}&nbsp;↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="archive" aria-labelledby="archive-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Archive</div>
+<h2 id="archive-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">これまでの学術集会</h2>
+</div>
+
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="aspect-ratio: 16 / 9; overflow: hidden; background: #DDE3EC; border-radius: 16px"><img src="img/df5c5d9bcfa546aba0184480390953a2.jpg" alt="第12回学術集会の参加者の集合写真" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<figcaption style="font-size: 13px; color: #4A5262"><span style="white-space: nowrap">第12回</span>（<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; font-variant-numeric: lining-nums">2025</span>年）の集合写真</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="aspect-ratio: 16 / 9; overflow: hidden; background: #DDE3EC; border-radius: 16px"><img src="img/e9da969e4b69fa647f22c4a0cf363598.jpg" alt="第2回学術集会の参加者の集合写真" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<figcaption style="font-size: 13px; color: #4A5262"><span style="white-space: nowrap">第2回</span>（<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; font-variant-numeric: lining-nums">2015</span>年）の集合写真</figcaption>
+</figure>
+</div>
+
+<ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #D2D9E3">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="13">
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 16px 0; border-bottom: 1px solid #D2D9E3">
+<div style="flex: 0 0 150px; display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 18px; color: #203070; white-space: nowrap">{{r.no}}</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #8A6A1C; font-variant-numeric: lining-nums">{{r.year}}</span>
+</div>
+<div style="flex: 0 1 200px; min-width: 0; font-size: 15px; line-height: 1.7; word-break: auto-phrase">{{r.date}}</div>
+<div style="flex: 1 1 280px; min-width: 0; font-size: 15px; line-height: 1.7; word-break: auto-phrase">{{r.venue}}</div>
+<div style="flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: 4px 20px">
+<sc-if value="{{r.hasAw}}" hint-placeholder-val="{{ true }}">
+<a href="#awards" onClick="{{r.pick}}" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #203070">受賞演題</a>
+</sc-if>
+<a href="{{r.link}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none; border-bottom: 1px solid #DDE3EC">{{r.linkLabel}}&nbsp;↗</a>
+</div>
+</li>
+</sc-for>
+</ol>
+
+</div>
+</section>
+
+
+
+<div style="height: clamp(56px, 5cqw, 80px)"></div>
+
+
+
+<footer style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; background: #0F1838; color: #F4F6FA; padding: 56px 24px 36px; width: 100%; box-sizing: border-box; position: relative; overflow: hidden; isolation: isolate; letter-spacing: 0.03em">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -6%; bottom: -40%; width: min(36%, 420px); height: auto; opacity: 0.08; z-index: -1; pointer-events: none">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; gap: 20px; align-items: flex-start; flex: 1 1 360px; min-width: 0">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="日本外科教育学会の紋章" style="width: 72px; height: 72px; object-fit: contain; flex: none">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Shippori Mincho B1', serif; font-size: 18px; font-weight: 700">一般社団法人 <span style="white-space: nowrap">日本外科教育学会</span></div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: rgba(244, 246, 250, 0.8)">Japanese Association for Surgical Education</div>
+<div style="font-size: 14px; line-height: 1.8; color: rgba(244, 246, 250, 0.88); margin-top: 8px">〒<span style="white-space: nowrap">104-0044</span> 東京都中央区明石町<span style="white-space: nowrap">9-1</span></div>
+</div>
+</div>
+<nav aria-label="サイトの案内" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; font-size: 14px; flex: 0 1 420px">
+<a href="summit.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">学術集会</a>
+<a href="join.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">入会のご案内</a>
+<a href="workshops.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">講習会</a>
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">会員マイページ</a>
+<a href="scholarship.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">留学奨学金</a>
+<a href="contact.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center"><span><span style="white-space: nowrap">お問い合わせ</span></span></a>
+<a href="library.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center; white-space: nowrap">教材・ツール・コンテンツ</a>
+<a href="industry.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">協賛のご案内</a>
+</nav>
+</div>
+<div style="border-top: 1px solid rgba(244, 246, 250, 0.18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(244, 246, 250, 0.8)">
+<span>© Japanese Association for Surgical Education</span>
+<span style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="privacy.html#privacy" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">プライバシーポリシー</a><a href="privacy.html#tokusho" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">特定商取引法に基づく表記</a></span>
+</div>
+</div>
+</footer>
+
+
+</div>
+</template>
+<script src="assets/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+renderVals() {
+const base = 'https://surgicaleducation.jp/SES/';
+const sets = {
+13: {
+title: '第13回（2026年）の受賞演題', date: '2026年9月12日・13日', venue: 'ウインクあいち（名古屋市）',
+link: 'https://surgicaleducation.jp/SES2026/', linkLabel: '第13回の特設サイト',
+awards: [
+{ prize: '最優秀演題賞', title: '消化器外科医のバーンアウトと離職意向：外科医療の持続可能性に向けた北海道横断調査', name: '佐野 海渡', org: '北海道大学大学院 医学研究院 消化器外科学教室II' },
+{ prize: '優秀演題賞', title: 'こんにゃく粉製模擬臓器の外科手技訓練における妥当性評価', name: '比企 瑠璃子', org: '杏林大学 医学部医学科' },
+{ prize: '優秀演題賞', title: '高頻度で認知過負荷を誘発する鏡視下シミュレーション<wbr>モデルの構築', name: '金澤 知大', org: '慶應義塾大学 医学部医学科' },
+{ prize: '最優秀レジデント演題賞', title: 'デジタル<wbr>イラストレーション（DI）による手術記録は外科修練を変えるか', name: '田口 航也', org: 'NHO 嬉野医療センター' },
+{ prize: '最優秀学生演題賞', title: '外科志向医学生の学生コミュニティへのニーズに関する検討：日本外科系学生連合<wbr>アンケート調査', name: '稲田 咲耶', org: '信州大学 医学部医学科' },
+{ prize: 'Most Impressive Award', title: '変革の意欲は高いのに改革が進まない：日本外科教育の障壁構造を示す横断調査', name: '石堂 敬太', org: '北海道大学大学院 医学院・医学研究院 消化器外科学教室II' },
+{ prize: '優秀ポスター賞', title: '', name: '前田 将宏', org: '京都大学医学部附属病院 消化管外科' },
+{ prize: '優秀ポスター賞', title: '教育手段としてのヘルニア技術認定取得', name: '加藤 翔子', org: '愛知医科大学病院 消化器外科' },
+{ prize: '優秀ポスター賞', title: '形成外科医による SaE コース受講経験の報告：教育意識の変容とアンケート調査', name: '鈴木 翔太郎', org: '福岡大学病院 形成外科' },
+{ prize: '優秀ポスター賞', title: '音声付き手術動画導入の障壁と運用設計：多職種調査に基づく外科教育実践報告', name: '長山 和弘', org: '川崎幸病院 呼吸器外科' },
+{ prize: '優秀ポスター賞', title: '腹腔鏡手術における鉗子位置情報の解析', name: '山田 海俊', org: '北海道大学大学院 情報科学院' },
+{ prize: '優秀ポスター賞', title: 'マイクロサージャン<wbr>育成<wbr>プログラム：これまでの歩みと改善に向けて', name: '林 優子', org: '岡山大学病院 形成外科' }
+]
+},
+12: { title: '第12回（2025年）の受賞者', date: '2025年9月13日・14日', venue: '京都大学 藤多記念ホール', link: base + 'SES2025.html', linkLabel: '第12回の受賞者とプログラム（今の学会サイト）', awards: [
+{ prize: '最優秀演題賞', title: '', name: '内藤 善', org: '手稲渓仁会病院 外科' },
+{ prize: '優秀演題賞', title: '', name: '櫻井 梓', org: '京都大学 産婦人科' },
+{ prize: '優秀演題賞', title: '', name: '佐野 海渡', org: '北海道大学大学院 医学研究院 消化器外科学教室II' },
+{ prize: '若手優秀演題賞', title: '', name: '斎藤 幹広', org: '京都大学 医学部医学科' },
+{ prize: '若手優秀演題賞', title: '', name: '金田 凌', org: '杏林大学 医学部医学科6年' },
+{ prize: 'Most Impressive賞', title: '', name: '石堂 敬太', org: '市立旭川病院' },
+{ prize: 'ポスター賞', title: '', name: '賀島 肇', org: '岡山大学病院 消化器外科' },
+{ prize: 'ポスター賞', title: '', name: '福井 由紀子', org: '京都大学医学部附属病院' },
+{ prize: 'ポスター賞', title: '', name: '富永 哲郎', org: '長崎大学大学院 外科学講座 大腸肛門外科' },
+{ prize: 'ポスター賞', title: '', name: '伊良部 真一郎', org: '聖隷浜松病院 外傷救急外科' },
+{ prize: 'ポスター賞', title: '', name: '上田 貴威', org: '大分大学医学部 総合外科 地域連携学講座' },
+{ prize: 'ポスター賞', title: '', name: '堀 周太郎', org: '慶應義塾大学医学部 外科学教室' }
+] },
+11: { title: '第11回（2024年）の受賞演題', date: '2024年9月7日・8日', venue: '北海道経済センター（札幌市）', link: base + 'SES2024.html', linkLabel: '第11回の受賞者とプログラム（今の学会サイト）', awards: [
+{ prize: '最優秀演題賞', title: '本邦における外科修練の現状と課題：全国アンケート調査報告', name: '渡部 純', org: '自治医科大学 消化器一般移植外科' },
+{ prize: 'Most Impressive賞', title: 'いくらだったら使いやすい？外科初期教育における縫合・結紮シミュレータの利用状況と価格設定に関する調査', name: '堀 周太郎', org: '慶應義塾大学医学部' },
+{ prize: 'Impressive賞', title: '腹腔鏡手術トレーニングにおける指導員の声掛けへの感性解析による評価', name: '杉山 佑', org: '慶應義塾大学大学院 システムデザイン・マネジメント研究科' },
+{ prize: 'Impressive賞', title: '外科手技習得を目指す会「ひも倶楽部」での6年間', name: '青山 稔', org: '杏林大学 医学部医学科' }
+] },
+10: { title: '第10回（2023年）の受賞演題', date: '2023年9月2日・3日', venue: '北海道経済センター（札幌市）', link: base + 'SES2023.html', linkLabel: '第10回の受賞者とプログラム（今の学会サイト）', awards: [
+{ prize: '最優秀演題賞', title: '3Dプリントによる患者個別血管モデルを活用したトレーニングシステムの開発：エキスパートの血管挿入技術向上の試み', name: '森田 亮', org: '北海道大学病院 放射線診断科' },
+{ prize: 'Most Impressive賞', title: '成長が遅い修練医に対する自発的な学習意欲を生み出す教育手法：3つ質問法', name: '今井 賢', org: '自治医科大学附属さいたま医療センター 産婦人科' }
+] },
+8: { title: '第8回（2021年）の受賞演題', date: '2021年9月18日・19日', venue: 'オンライン', link: base + 'SES2021.html', linkLabel: '第8回の受賞者（今の学会サイト）', awards: [
+{ prize: '最優秀演題賞', title: 'Minimally invasive surgeryに対する新規教育システムの開発', name: '真崎 純一', org: '東京医科大学' },
+{ prize: 'Most Impressive賞', title: '超一流を目指す5年目外科医の初めての臨床研究での課題：離島医療圏での腹腔鏡手技指導支援体制作り', name: '福本 将之', org: '長崎県五島中央病院' }
+] }
+};
+const sel = (this.state && this.state.sel) || 13;
+const pick = (n) => () => this.setState({ sel: n });
+const order = [[13, 2026], [12, 2025], [11, 2024], [10, 2023], [8, 2021]];
+const tabs = order.map(([n, y]) => ({
+label: '第' + n + '回', year: String(y), pick: pick(n),
+pressed: n === sel ? 'true' : 'false',
+bg: n === sel ? '#203070' : '#FFFFFF',
+color: n === sel ? '#FFFFFF' : '#203070',
+border: n === sel ? '#203070' : '#D2D9E3'
+}));
+const cur = sets[sel];
+const raw = [
+[13, 2026, '9月12日・13日', 'ウインクあいち（名古屋市）', 'https://surgicaleducation.jp/SES2026/', '特設サイト'],
+[12, 2025, '9月13日・14日', '京都大学 藤多記念ホール', base + 'SES2025.html', '受賞者とプログラム'],
+[11, 2024, '9月7日・8日', '北海道経済センター（札幌市）', base + 'SES2024.html', '受賞者とプログラム'],
+[10, 2023, '9月2日・3日', '北海道経済センター（札幌市）', base + 'SES2023.html', '受賞者とプログラム'],
+[9, 2022, '9月17日・18日', '北海道大学 学友会館フラテ（会場とWebの両方）', base + 'SES2022.html', 'プログラム'],
+[8, 2021, '9月18日・19日', 'オンライン', base + 'SES2021.html', '受賞者'],
+[7, 2020, '2021年2月27日', 'オンライン', base + 'SES2020.html', 'プログラム'],
+[6, 2019, '7月13日・14日', '札幌市教育文化会館', base + 'SES2019.html', 'プログラム'],
+[5, 2018, '7月28日・29日', '札幌市教育文化会館', base + 'SES2018.html', 'プログラム'],
+[4, 2017, '7月8日・9日', '札幌市教育文化会館', base + 'SES2017.html', 'プログラム'],
+[3, 2016, '7月9日・10日', '札幌市教育文化会館', base + 'SES2016.html', 'プログラム'],
+[2, 2015, '7月4日・5日', '札幌グランドホテル', base + 'SES2015.html', 'プログラム'],
+[1, 2014, '7月26日', 'ゆうばりホテルシューパロ（北海道夕張市）', base + 'SES2014.html', 'プログラム']
+];
+const rows = raw.map(([n, y, d, v, l, ll]) => ({
+no: '第' + n + '回', year: String(y), date: d, venue: v, link: l, linkLabel: ll,
+hasAw: !!sets[n], pick: pick(n)
+}));
+return {
+tabs: tabs,
+pTitle: cur.title, pPlace: cur.date + "　" + cur.venue,
+pLink: cur.link, pLinkLabel: cur.linkLabel,
+awards: cur.awards.map((a) => ({ prize: a.prize, title: a.title, hasTitle: !!a.title, name: a.name, org: a.org })),
+hasList: cur.awards.length > 0,
+noList: cur.awards.length === 0,
+rows: rows
+};
+}
+}
+DC.keep = new RegExp("\u304a\u554f\u3044\u5408\u308f\u305b|\uff08SMOOSY\uff09\u3078|\uff08SMOOSY\uff09\u3067|\u53c2\u52a0\u3067\u304d\u308b\u4eba|\u7acb\u3061\u306e\u307c\u308b|\u30a6\u30a4\u30f3\u30af\u3042\u3044\u3061|\u3054\u8acb\u6c42|\u3068\u3057\u3066|\u306b\u3064\u3044\u3066|\u3054\u3042\u3044\u3055\u3064|(?:\\d{4}\u5e74)?\\d{1,2}\u6708\\d{1,2}\u65e5(?:\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d\u30fb\u4e88\u5b9a]+\uff09)?|\\d{1,2}\u65e5\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d]\uff09|\\d+(?:-\\d+)+|\u7b2c\\d+\u56de", "g"); DC.proseMin = 90;
+DC.mount(Component, {});
+</script>
 </body>
 </html>

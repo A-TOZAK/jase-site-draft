@@ -2,193 +2,515 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【デザイン案】教材と動画｜日本外科教育学会</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="日本外科教育学会の動画、外科教育の教材、会員の論文を集めたページです。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<!-- ロゴの帯の和文（明朝・仮置き）。使う字だけを読みこむ -->
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E6%97%A5%E6%9C%AC%E5%A4%96%E7%A7%91%E6%95%99%E8%82%B2%E5%AD%A6%E4%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="draft-tools/memo.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>教材・ツール・コンテンツ｜日本外科教育学会</title>
+<link rel="icon" href="img/e6a2cabc25a3a80f78fa31e66cca582f.png">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<style>body{background:#EEF1F5}</style>
 </head>
-<body data-page="教材と動画">
+<body>
+<div id="app"></div>
+<template id="dc-tpl">
+<div style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; background: #EEF1F5; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em">
 
-<!-- 帯・お知らせの帯・ヘッダー・フッターは index.html から tools/parts.py で写す。ここでは直さない -->
-<!-- part:bar -->
-<!-- 下書きの帯：公開する本番では、この帯と draft-tools/ と robots の行を外す -->
-<div class="dm-bar dm-ui" data-version="v6" data-date="2026-11-07">
-<p><b>デザイン案 v6</b><span class="dm-date">2026年11月7日</span><span class="dm-warn">公式サイトではありません。申込や規程のリンクは、今の学会サイトにつないでいます。</span></p>
-<button type="button" class="dm-toggle" aria-pressed="false">気になる所をメモ<span class="dm-count"></span></button>
+
+
+<div class="jase-hd" style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(20, 30, 74, 0.10)">
+<div class="jase-hd-band" style="background: #141E4A; color: #F4F6FA">
+<div class="jase-hd-band-in" style="max-width: 1280px; margin: 0 auto; padding: 6px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; min-height: 56px; box-sizing: border-box">
+<a href="workshops.html" class="jase-hd-notice" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; color: #F4F6FA; text-decoration: none; font-size: 13px; line-height: 1.6">
+<span class="jase-hd-pill" style="background: #B00818; color: #FFFFFF; font-weight: 700; padding: 1px 10px; border-radius: 999px">受付中</span>
+<span style="word-break: auto-phrase">外科指導医のためのワークショップ（<span style="white-space: nowrap"><span style="white-space: nowrap">2027年2月20日</span>〜23日</span>）の申込を受け付けています</span>
+</a>
+<div class="jase-hd-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(8px, 1.4cqw, 12px); margin-left: auto">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(244, 246, 250, 0.6); box-sizing: border-box; color: #F4F6FA; text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap">会員マイページ</a>
+<a href="join.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 0 0 2px rgba(216, 168, 56, 0.35)">入会のご案内</a>
 </div>
-<!-- /part:bar -->
-<!-- part:notice -->
-<div class="notice" data-sec="重要なお知らせの帯" role="region" aria-label="重要なお知らせ">
-<div class="wrap"><b>重要</b><span>McGill 外科教育スカラーシップ 2027年度の募集は、2026年10月31日で締め切りました。<a href="scholarship.html">くわしく</a></span></div>
 </div>
-<!-- /part:notice -->
-<!-- part:header -->
-<!-- ロゴの帯：両側に紋章（白い方のB）、間に学会名。どちらも2026年11月7日に届いた正式なロゴ（JASE_logo3_B）から切り出した画像 -->
-<div class="banner" data-sec="ロゴの帯">
-<div class="wrap">
-<a class="lockup" href="index.html" aria-label="日本外科教育学会 トップへ">
-<img src="img/jase_seal.png" alt="日本外科教育学会の紋章">
-<img class="wordmark" src="img/jase_wordmark.png" alt="" width="389" height="56">
-<img src="img/jase_seal.png" alt="">
+</div>
+<header class="jase-hd-bar" style="background: #FFFFFF">
+<div class="jase-hd-bar-in" style="max-width: 1280px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; justify-content: space-between">
+<a href="index.html" aria-label="日本外科教育学会 トップへ" class="jase-hd-logo" style="display: flex; align-items: center; gap: clamp(6px, 1.6cqw, 12px); text-decoration: none; min-height: 44px; min-width: 0; flex: 0 1 auto">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+<img src="img/8ccee2c33425c112ead936ffb0c35d6e.png" alt="日本外科教育学会 Japanese Association for Surgical Education" class="jase-hd-name" style="width: clamp(170px, 48cqw, 290px); height: auto; display: block; flex: none">
+<img src="img/9de59560fb741565592b8ca8d095014a.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+</a>
+<details class="jase-hd-menu" style="display: none">
+<summary class="jase-hd-menu-btn"><span class="jase-hd-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="jase-hd-menu-open">メニュー</span><span class="jase-hd-menu-close">閉じる</span></summary>
+</details>
+<nav aria-label="メインメニュー" class="jase-hd-nav" style="flex: 0 1 auto; min-width: 0">
+<div class="jase-hd-nav-list" style="display: flex; flex-wrap: wrap; gap: 0 36px; justify-content: flex-end; white-space: nowrap">
+
+<a href="summit.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Summit</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学術集会</span>
+</a>
+
+<a href="workshops.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Workshops</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">講習会</span>
+</a>
+
+<a href="scholarship.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Scholarship</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">留学奨学金</span>
+</a>
+
+<a href="library.html" aria-current="page" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid #D8A838">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Contents</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 700; color: #203070">教材・ツール</span>
+</a>
+
+<a href="news.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">News</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">お知らせ</span>
+</a>
+
+<a href="about.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">About</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学会<span style="white-space: nowrap">について</span></span>
+</a>
+
+</div>
+<div class="jase-hd-nav-actions" style="display: none">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" class="jase-hd-nav-mypage">会員マイページ</a>
+<a href="join.html" class="jase-hd-nav-join">入会のご案内</a>
+</div>
+</nav>
+</div>
+</header>
+</div>
+
+
+<div role="note" aria-label="このページの状態" style="padding: 24px 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border: 1px solid #203070; border-radius: 16px; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px">
+<span style="border: 1px solid #203070; color: #203070; font-size: 13px; font-weight: 700; padding: 1px 12px; border-radius: 999px; white-space: nowrap">準備中</span>
+<span style="font-size: 15px; font-weight: 700; color: #203070">このページは準備中です。</span>
+<span style="font-size: 14px; color: #4A5262; text-wrap: pretty">中身は、準備ができたものから順に入れていきます。</span>
+</div>
+</div>
+
+<section aria-labelledby="lib-h" style="padding: 24px 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); justify-content: center; display: flex; flex-direction: column; gap: 16px">
+<nav aria-label="パンくずリスト" style="font-size: 13px; color: #4A5262; display: flex; gap: 8px; align-items: center"><a href="index.html" style="color: #203070; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">トップ</a><span aria-hidden="true">›</span><span>教材と動画</span></nav>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Library</div>
+<h1 id="lib-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(36px, 4cqw, 54px); line-height: 1.3; color: #203070">教材と動画</h1>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #203070; word-break: auto-phrase; text-wrap: pretty"><span style="white-space: nowrap">Videos, Materials</span> <span style="white-space: nowrap">and Papers</span></p>
+<p style="margin: 0; max-width: 40em; font-size: 16px; line-height: 1.95; text-wrap: pretty">外科教育の動画、教材、会員の論文を集めたページです。<br>動画は、学会のYouTube<wbr>チャンネルから新しい順に並べています。</p>
+<p style="margin: 0; max-width: 34em; font-size: 15px; line-height: 1.9; color: #4A5262; text-wrap: pretty">中身は6つの入口に分けています。準備ができたものから、順に増やします。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px">
+<a href="#shelf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">6つの入口</a>
+<a href="#videos" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">動画と対談</a>
+<a href="#papers" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">会員の論文</a>
+<a href="#resources" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">教育資源</a>
+</div>
+</div>
+
+<aside aria-label="新しい動画" aria-roledescription="スライド" style="flex: 1 1 360px; min-width: 0; position: relative; overflow: hidden; isolation: isolate; background: #141E4A; color: #F4F6FA; padding: 28px 28px 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; border-radius: 20px; overflow: hidden">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" style="position: absolute; right: -24%; bottom: -26%; width: 92%; height: auto; opacity: 0.16; z-index: -1; pointer-events: none">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #D8A838; text-transform: uppercase">New Video</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: rgba(244, 246, 250, 0.78); font-variant-numeric: lining-nums">{{counter}}</span>
+</div>
+<div style="display: grid">
+<sc-for list="{{slides}}" as="s" hint-placeholder-count="3">
+<div aria-hidden="{{s.hidden}}" style="grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; opacity: {{s.op}}; visibility: {{s.vis}}; transition: opacity 0.6s ease, visibility 0.6s ease">
+<a href="video.html" aria-label="{{s.aria}}" style="position: relative; display: block; aspect-ratio: 16 / 9; background: #0F1838; border: 1px solid rgba(216, 168, 56, 0.35); text-decoration: none; color: #F4F6FA; overflow: hidden; border-radius: 16px">
+<img src="{{s.thumb}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 1.5px solid #D8A838; background: rgba(15, 24, 56, 0.72); border-radius: 50%; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#D8A838"><path d="M8 5.5v13l11-6.5z"></path></svg>
+</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px">
+<span style="border: 1px solid rgba(244, 246, 250, 0.55); font-size: 12px; padding: 1px 10px; border-radius: 999px">{{s.kind}}</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 17px; color: rgba(244, 246, 250, 0.82); font-variant-numeric: lining-nums">{{s.date}}</span>
+</div>
+<p data-jase-prose style="margin: 0; font-size: 14px; color: rgba(244, 246, 250, 0.82); text-wrap: pretty">{{s.series}}</p>
+<p data-jase-prose style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; line-height: 1.6; word-break: auto-phrase; text-wrap: pretty">{{s.title}}</p>
+<a href="video.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 15px; font-weight: 700; border-radius: 999px">この動画を見る</a>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(244, 246, 250, 0.22); padding-top: 12px">
+<button type="button" onClick="{{prev}}" aria-label="前へ" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 1px solid rgba(244, 246, 250, 0.5); color: #F4F6FA; cursor: pointer; padding: 0; border-radius: 999px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg></button>
+<div aria-hidden="true" style="display: flex; gap: 8px">
+<sc-for list="{{slides}}" as="d" hint-placeholder-count="3">
+<span style="width: 24px; height: 3px; background: {{d.dot}}"></span>
+</sc-for>
+</div>
+<span style="display: flex; gap: 6px"><button type="button" onClick="{{next}}" aria-label="次へ" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 1px solid rgba(244, 246, 250, 0.5); color: #F4F6FA; cursor: pointer; padding: 0; border-radius: 999px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></button><button type="button" onClick="{{toggle}}" aria-label="{{toggleLabel}}" style="min-width: 44px; height: 44px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; background: transparent; border: 1px solid rgba(244, 246, 250, 0.5); color: #F4F6FA; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; cursor: pointer; border-radius: 999px">{{toggleText}}</button></span>
+</div>
+</aside>
+</div>
+</section>
+
+<section id="shelf" aria-labelledby="shelf-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Six Shelves</div>
+<h2 id="shelf-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">6つの入口</h2>
+</div>
+<p style="margin: 0; max-width: 36em; font-size: 15px; line-height: 1.95; color: #4A5262; text-wrap: pretty">学びの中身を、6つに分けて置いています。まだ中身のない入口は「準備中」<span style="white-space: nowrap">として</span>います。準備ができたものから、順に増やします。</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+
+<a href="#videos" style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">01</span><span style="background: #203070; color: #FFFFFF; font-size: 13px; font-weight: 700; padding: 2px 12px; white-space: nowrap; border-radius: 999px">14本</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">動画・対談</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Videos &amp; Talks</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">JASE ウェビナーと、学術集会の講演の録画です。</p>
+</a>
+
+<a href="#papers" style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">02</span><span style="background: #203070; color: #FFFFFF; font-size: 13px; font-weight: 700; padding: 2px 12px; white-space: nowrap; border-radius: 999px">論文9本・書籍1冊</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">論文・出版物</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Papers &amp; Books</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">会員が発表した論文と、外科教育の書籍です。</p>
+</a>
+
+<a href="#resources" style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">03</span><span style="background: #203070; color: #FFFFFF; font-size: 13px; font-weight: 700; padding: 2px 12px; white-space: nowrap; border-radius: 999px">3件</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">評価ツール・教育資源</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Assessment &amp; Resources</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">教育に使える解説と、外部の学びのサイトです。</p>
+</a>
+
+<div style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">04</span><span style="border: 1px solid #5B6372; color: #4A5262; font-size: 13px; font-weight: 700; padding: 1px 12px; white-space: nowrap; border-radius: 999px">準備中です</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">調査・プロジェクト</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Research &amp; Projects</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">学会の調査や、進めているプロジェクトを載せます。</p>
+</div>
+
+<div style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">05</span><span style="border: 1px solid #5B6372; color: #4A5262; font-size: 13px; font-weight: 700; padding: 1px 12px; white-space: nowrap; border-radius: 999px">準備中です</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">委員会活動・コラム</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Committees &amp; Columns</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">委員会の活動と、会員のコラムを載せます。</p>
+</div>
+
+<a href="industry.html" style="background: #F4F6FA; border-radius: 16px; padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">06</span><span style="border: 1px solid #203070; color: #203070; font-size: 13px; font-weight: 700; padding: 1px 12px; white-space: nowrap; border-radius: 999px">企業のページへ</span></div>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 22px; color: #203070; word-break: auto-phrase">企業・教育製品</h3>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #5B6372">Industry &amp; Products</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.85; color: #4A5262; text-wrap: pretty">協賛企業の製品や、教育に使うシミュレーターの紹介です。</p>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="videos" aria-labelledby="videos-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">01　Videos &amp; Talks</div>
+<h2 id="videos-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">動画と対談</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 36em">
+<p style="margin: 0; font-size: 15px; line-height: 1.95; color: #4A5262; text-wrap: pretty">動画は、このサイトの中で見られます。回によっては、見たあとに任意の理解度チェックがあります。答えや学習の記録は保存しません。</p>
+<a href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 15px; font-weight: 500; text-decoration: none; border-bottom: 1px solid #203070">学会のYouTubeチャンネル&nbsp;↗</a>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; border-bottom: 1px solid #D2D9E3; padding-bottom: 12px">
+<span style="width: 12px; height: 12px; background: #203070; align-self: center; border-radius: 3px"></span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #203070">JASE Webinar</span>
+<span style="font-size: 15px; font-weight: 700">JASE ウェビナー</span>
+<span style="font-size: 14px; color: #4A5262">11本</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 28px 24px">
+<sc-for list="{{webinars}}" as="v" hint-placeholder-count="11">
+<a href="video.html" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<span style="position: relative; display: block; aspect-ratio: 16 / 9; background: #141E4A; overflow: hidden; border-radius: 16px">
+<img src="{{v.thumb}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; right: 14px; bottom: 14px; width: 40px; height: 40px; border: 1px solid rgba(244, 246, 250, 0.8); background: rgba(15, 24, 56, 0.72); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#F4F6FA"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+<span style="position: absolute; right: 12px; top: 10px; display: {{v.quizDisp}}; background: #D8A838; color: #141E4A; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px">理解度チェックつき</span>
+</span>
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #8A6A1C; font-variant-numeric: lining-nums">{{v.date}}</span><span style="font-size: 13px; color: #4A5262">{{v.series}}</span></span>
+<span style="font-size: 15px; font-weight: 500; line-height: 1.7; word-break: auto-phrase">{{v.title}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; border-bottom: 1px solid #D2D9E3; padding-bottom: 12px">
+<span style="width: 12px; height: 12px; background: #D8A838; align-self: center; border-radius: 3px"></span>
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #8A6A1C">Summit Talks</span>
+<span style="font-size: 15px; font-weight: 700">学術集会の講演</span>
+<span style="font-size: 14px; color: #4A5262">3本</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 28px 24px">
+<sc-for list="{{talks}}" as="v" hint-placeholder-count="3">
+<a href="video.html" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #1C2433; min-height: 44px">
+<span style="position: relative; display: block; aspect-ratio: 16 / 9; background: #141E4A; overflow: hidden; border-radius: 16px">
+<img src="{{v.thumb}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; right: 14px; bottom: 14px; width: 40px; height: 40px; border: 1px solid rgba(244, 246, 250, 0.8); background: rgba(15, 24, 56, 0.72); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#F4F6FA"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+</span>
+<span style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: #8A6A1C; font-variant-numeric: lining-nums">{{v.date}}</span><span style="font-size: 13px; color: #4A5262">{{v.series}}</span></span>
+<span style="font-size: 15px; font-weight: 500; line-height: 1.7; word-break: auto-phrase">{{v.title}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section id="papers" aria-labelledby="papers-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">02　Papers &amp; Books</div>
+<h2 id="papers-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">論文・出版物</h2>
+</div>
+<p style="margin: 0; max-width: 36em; font-size: 15px; line-height: 1.95; color: #4A5262; text-wrap: pretty">会員が発表した外科教育の論文を、年ごとに、新しい年から載せます。書き方は「著者．題．雑誌．年；巻（号）：頁．doi」でそろえています。</p>
+</div>
+
+<article aria-labelledby="book-h" style="background: #F4F6FA; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; gap: 24px 36px; align-items: center">
+<div style="flex: 0 0 150px; aspect-ratio: 3 / 4; border: 1px dashed #A9B4C4; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: #5B6372; font-size: 13px; text-align: center; border-radius: 16px; overflow: hidden">[表紙の画像]</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; border: 1px solid #8A6A1C; color: #8A6A1C; font-size: 12px; padding: 1px 10px; border-radius: 999px">書籍</span>
+<h3 id="book-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(22px, 2.2cqw, 28px); color: #203070; line-height: 1.5; word-break: auto-phrase">外科医の育て方―外科教育を科学する</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">南江堂から<span style="white-space: nowrap">2026年4月</span>に発売されました。外科教育を、科学<span style="white-space: nowrap">として</span>とらえ直す本です。</p>
+<a href="https://www.nankodo.co.jp/g/g9784524207350/" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #203070; color: #FFFFFF; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px">南江堂のページで見る&nbsp;↗</a>
+</div>
+</article>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0 0 8px; font-size: 16px; font-weight: 700; color: #203070">会員の論文</h3>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; border-top: 1px solid #D2D9E3; padding-top: 24px">
+<h4 style="margin: 0; flex: 0 0 120px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 40px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">2026</h4>
+<ol style="margin: 0; padding: 0; list-style: none; flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column">
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p class="jase-prose" style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Fukunaga A, Poudel S, et al. <span style="font-weight: 700; color: #203070">Early Learning Curve of a Novice Surgeon in Robot-Assisted Pulmonary Resection: Assessment Using the Robot-Assisted Thoracic Surgery Assessment Tool (RATSAT), Derived From the Video-Assisted Thoracoscopic Surgery Assessment Tool (VATSAT).</span> <i>Cureus</i>. 2026;18(6):e111262.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.7759/cureus.111262" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px">doi:10.7759/cureus.111262</a></div>
+</li>
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">石堂 敬太, 佐野 海渡, 本吉 章嵩, 内藤 善, Saseem Poudel, 平野 聡. <span style="font-weight: 700; color: #203070">【次世代を拓く整形外科教育】（II章）診療教育　外科医のノンテクニカルスキル.</span> <i>整形外科</i>. 2026;77(6):<span style="white-space: nowrap">541-544</span>.</p>
+</li>
+<li style="padding: 0 0 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Sano K, Poudel S, et al. <span style="font-weight: 700; color: #203070">Burnout as a process driver of surgical attrition: a narrative review of the path to dropout.</span> <i>Global Surgical Education</i>. 2026;5:7.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.1007/s44186-025-00418-x" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px"><span>doi:10.1007/s<span style="white-space: nowrap">44186-025-00418</span>-x</span></a></div>
+</li>
+</ol>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; border-top: 1px solid #D2D9E3; padding-top: 24px">
+<h4 style="margin: 0; flex: 0 0 120px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 40px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">2025</h4>
+<ol style="margin: 0; padding: 0; list-style: none; flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column">
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">石堂 敬太. <span style="font-weight: 700; color: #203070">新人器械出し看護師の「見える学び」を支援する——評価ツール“SCOPE”で変わる手術室教育の可能性.</span> <i>OPE nursing</i>. 2025;40(11):<span style="white-space: nowrap">1149-52</span>.</p>
+</li>
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Poudel S, Ishizuka Y, et al. <span style="font-weight: 700; color: #203070">Feasibility of a mutual intraoperative evaluation system for residents and attendings in Japan: a pilot single-center study.</span> <i>Global Surgical Education</i>. 2025;4:83.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.1007/s44186-025-00396-0" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px"><span>doi:10.1007/s<span style="white-space: nowrap">44186-025-00396-0</span></span></a></div>
+</li>
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Poudel S, Hirano S. <span style="font-weight: 700; color: #203070">Cultural and Organizational Resistance to Surgical Education Reform: A Narrative Review.</span> <i>J Surg Educ</i>. 2025;82(9):103587.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.1016/j.jsurg.2025.103587" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px">doi:10.1016/j.jsurg.2025.103587</a><a href="https://pubmed.ncbi.nlm.nih.gov/40580607/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px">PubMed&nbsp;↗</a></div>
+</li>
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Hayashi M, Poudel S, et al. <span style="font-weight: 700; color: #203070">Challenges faced by novice surgeons in preoperative preparation for emergency surgery: a qualitative study.</span> <i>Global Surgical Education</i>. 2025;4:68.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.1007/s44186-025-00379-1" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px"><span>doi:10.1007/s<span style="white-space: nowrap">44186-025-00379-1</span></span></a></div>
+</li>
+<li style="padding: 0 0 18px; border-bottom: 1px solid #DDE3EC; margin-bottom: 18px">
+<p class="jase-prose" style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Tsukada M, Tazawa R, Poudel S, Motoyoshi A, Naito Z, Hirano S. <span style="font-weight: 700; color: #203070">Developing an objective framework for scrub nurse training: A Japanese pilot study.</span> <i>Journal of Perioperative Nursing</i>. 2025;38(3):8–13, s-4–s-5.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.26550/2209-1092.1384" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px"><span>doi:10.26550/<span style="white-space: nowrap">2209-1092</span>.1384</span></a></div>
+</li>
+<li style="padding: 0 0 18px">
+<p style="margin: 0; font-size: 15px; line-height: 1.85; text-wrap: pretty">Ishido K, Kiriyama K, Poudel S, Hiradate M, Kono Y, Kurashima Y, Hirano S. <span style="font-weight: 700; color: #203070">Differences in Preoperative Preparation Between Novice Surgeons and Experts: A Scoping Review.</span> <i>J Surg Educ</i>. 2025;82(7):103540.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="https://doi.org/10.1016/j.jsurg.2025.103540" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px">doi:10.1016/j.jsurg.2025.103540</a><a href="https://pubmed.ncbi.nlm.nih.gov/40378681/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; color: #203070; font-size: 14px">PubMed&nbsp;↗</a></div>
+</li>
+</ol>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="resources" aria-labelledby="res-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">03　Assessment &amp; Resources</div>
+<h2 id="res-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4; word-break: auto-phrase">評価ツール・教育資源</h2>
+<p style="margin: 0; max-width: 32em; font-size: 16px; line-height: 1.95; text-wrap: pretty">手術室の安全や、シミュレーション教育<span style="white-space: nowrap">について</span>学べる資料です。学会のサイトにある解説と、外部の学びのサイトを並べています。</p>
+</div>
+<div style="flex: 1.1 1 440px; min-width: 0; aspect-ratio: 3 / 2; overflow: hidden; background: #DDE3EC; border-radius: 20px">
+<img src="img/f380cb07c7301e275cd7d73a828d6326.jpg" alt="手術室の器械台に、手術の器械が並んでいる" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
+<a href="https://surgicaleducation.jp/smoke.html" target="_blank" rel="noopener" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433; min-height: 44px">
+<span style="align-self: flex-start; border: 1px solid #203070; color: #203070; font-size: 12px; padding: 1px 10px; border-radius: 999px">解説</span>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 21px; color: #203070; word-break: auto-phrase">Surgical Smoke</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">エネルギーデバイスを使ったときに<span style="white-space: nowrap">立ちのぼる</span>煙と、患者や医療者の健康へのリスクの解説です（<span style="white-space: nowrap">2021年4月版</span>）。</p>
+<span style="margin-top: auto; font-size: 14px; font-weight: 700; color: #203070">開く&nbsp;↗</span>
+</a>
+<a href="https://www.kibanken.org/fuse" target="_blank" rel="noopener" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433; min-height: 44px">
+<span style="align-self: flex-start; border: 1px solid #5B6372; color: #4A5262; font-size: 12px; padding: 1px 10px; border-radius: 999px">外部サイト</span>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 21px; color: #203070; word-break: auto-phrase">安全なエネルギーデバイスの使用（FUSE）</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">手術で使うエネルギー機器を、安全に使うための学びです。</p>
+<span style="margin-top: auto; font-size: 14px; font-weight: 700; color: #203070">開く&nbsp;↗</span>
+</a>
+<a href="https://surgicaleducation.jp/simwiki.html" target="_blank" rel="noopener" style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #1C2433; min-height: 44px">
+<span style="align-self: flex-start; border: 1px solid #203070; color: #203070; font-size: 12px; padding: 1px 10px; border-radius: 999px">解説</span>
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 21px; color: #203070; word-break: auto-phrase">SimWiki</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">シミュレーション教育<span style="white-space: nowrap">について</span>の解説です。</p>
+<span style="margin-top: auto; font-size: 14px; font-weight: 700; color: #203070">開く&nbsp;↗</span>
 </a>
 </div>
 </div>
-<header class="hd" data-sec="メニュー">
-<div class="wrap">
-<a class="mini" href="index.html" aria-label="日本外科教育学会 トップへ" tabindex="-1"><img src="img/jase_seal.png" alt=""></a>
-<nav class="gnav" aria-label="メインメニュー">
-<a href="summit.html"><b>Summit</b><span>学術集会</span></a>
-<a href="workshops.html"><b>Workshops</b><span>講習会</span></a>
-<a href="scholarship.html"><b>Scholarship</b><span>留学奨学金</span></a>
-<a href="library.html" aria-current="page"><b>Library</b><span>教材と動画</span></a>
-<a href="news.html"><b>News</b><span>お知らせ</span></a>
-<a href="about.html"><b>About</b><span>学会について</span></a>
-<a class="sp-only ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ</a>
+</section>
+
+<section aria-labelledby="ws-band-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; position: relative; overflow: hidden; isolation: isolate; background: #141E4A; color: #F4F6FA; border-radius: 20px; padding: clamp(36px, 4cqw, 56px) clamp(28px, 4cqw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -6%; bottom: -30%; width: max(220px, min(40%, 460px)); height: auto; opacity: 0.16; z-index: -1; pointer-events: none">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #D8A838; text-transform: uppercase">Workshops</div>
+<h2 id="ws-band-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(26px, 2.6cqw, 34px); line-height: 1.5; word-break: auto-phrase">教え方を、講習会で学ぶ</h2>
+<p class="jase-prose" style="margin: 0; max-width: 34em; font-size: 15px; line-height: 1.9; color: rgba(244, 246, 250, 0.86); text-wrap: pretty">外科指導医のためのワークショップ（Surgeons as Educators）では、外科教育の基本を4日間・25項目で学べます。次の回は<span style="white-space: nowrap"><span style="white-space: nowrap">2027年2月20日（土）</span></span>から<span style="white-space: nowrap"><span style="white-space: nowrap">23日（火）</span></span>です。申込の締切は<span style="white-space: nowrap"><span style="white-space: nowrap">2026年12月31日（木）</span></span>です。</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="workshops.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 15px; font-weight: 700; border-radius: 999px">講習会の案内を見る</a>
+<a href="workshops.html#courses" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #B00818; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 700; border-radius: 999px">コースを選んで申し込む</a>
+</div>
+</div>
+</section>
+
+<div style="height: clamp(56px, 5cqw, 80px)"></div>
+
+
+
+<footer style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; background: #0F1838; color: #F4F6FA; padding: 56px 24px 36px; width: 100%; box-sizing: border-box; position: relative; overflow: hidden; isolation: isolate; letter-spacing: 0.03em">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -6%; bottom: -40%; width: min(36%, 420px); height: auto; opacity: 0.08; z-index: -1; pointer-events: none">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; gap: 20px; align-items: flex-start; flex: 1 1 360px; min-width: 0">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="日本外科教育学会の紋章" style="width: 72px; height: 72px; object-fit: contain; flex: none">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Shippori Mincho B1', serif; font-size: 18px; font-weight: 700">一般社団法人 <span style="white-space: nowrap">日本外科教育学会</span></div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: rgba(244, 246, 250, 0.8)">Japanese Association for Surgical Education</div>
+<div style="font-size: 14px; line-height: 1.8; color: rgba(244, 246, 250, 0.88); margin-top: 8px">〒<span style="white-space: nowrap">104-0044</span> 東京都中央区明石町<span style="white-space: nowrap">9-1</span></div>
+</div>
+</div>
+<nav aria-label="サイトの案内" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; font-size: 14px; flex: 0 1 420px">
+<a href="summit.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">学術集会</a>
+<a href="join.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">入会のご案内</a>
+<a href="workshops.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">講習会</a>
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">会員マイページ</a>
+<a href="scholarship.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">留学奨学金</a>
+<a href="contact.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center"><span><span style="white-space: nowrap">お問い合わせ</span></span></a>
+<a href="library.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center; white-space: nowrap">教材・ツール・コンテンツ</a>
+<a href="industry.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">協賛のご案内</a>
 </nav>
-<div class="acts">
-<a class="btn join" href="join.html">入会のご案内</a>
-<a class="btn my" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener"><span>会員マイページ ↗</span><small>会費・参加費のお支払い</small></a>
-<button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><i></i></button>
+</div>
+<div style="border-top: 1px solid rgba(244, 246, 250, 0.18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(244, 246, 250, 0.8)">
+<span>© Japanese Association for Surgical Education</span>
+<span style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="privacy.html#privacy" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">プライバシーポリシー</a><a href="privacy.html#tokusho" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">特定商取引法に基づく表記</a></span>
 </div>
 </div>
-</header>
-<!-- /part:header -->
-
-<main>
-<section class="ph" data-sec="ページの見出し">
-<div class="wrap">
-<nav class="crumb" aria-label="現在地"><a href="index.html">トップ</a><i>›</i><span>教材と動画</span></nav>
-<div class="ph-body has-side">
-<div class="ph-main">
-<p class="ph-en">Library</p>
-<h1>教材と動画<small>Videos, Materials and Papers</small></h1>
-<p class="ph-lead phrase">外科教育の動画、教材、会員の論文を集めたページです。動画は、学会のYouTubeチャンネルから、新しい順に並べています。</p>
-</div>
-<!-- videos:side -->
-<div class="car side" aria-roledescription="carousel" aria-label="新しい動画">
-<div class="track">
-<article class="slide s3" aria-roledescription="slide" aria-label="1枚目（全3枚）">
-<div class="bg"><img src="https://i.ytimg.com/vi/oIVFj2_jKL0/hqdefault.jpg" alt=""></div>
-<p class="kind">NEW VIDEO　ウェビナー</p>
-<p class="ja v-title">第13回 JASE ウェビナー　認知負荷（Cognitive load）を理解し、外科教育をより効率的に</p>
-<p class="meta">2025.02.06</p>
-<a class="go" href="https://www.youtube.com/watch?v=oIVFj2_jKL0" target="_blank" rel="noopener">YouTubeで見る</a>
-</article>
-<article class="slide s3" aria-roledescription="slide" aria-label="2枚目（全3枚）">
-<div class="bg"><img src="https://i.ytimg.com/vi/J9IHadBF4EY/hqdefault.jpg" alt=""></div>
-<p class="kind">NEW VIDEO　ウェビナー</p>
-<p class="ja v-title">第11回 JASE ウェビナー　外科医のパフォーマンス評価</p>
-<p class="meta">2024.11.25</p>
-<a class="go" href="https://www.youtube.com/watch?v=J9IHadBF4EY" target="_blank" rel="noopener">YouTubeで見る</a>
-</article>
-<article class="slide s3" aria-roledescription="slide" aria-label="3枚目（全3枚）">
-<div class="bg"><img src="https://i.ytimg.com/vi/goj7BOPpmwk/hqdefault.jpg" alt=""></div>
-<p class="kind">NEW VIDEO　ウェビナー</p>
-<p class="ja v-title">第10回 JASE ウェビナー　ど素人から始める効率的なデータ整理</p>
-<p class="meta">2024.08.14</p>
-<a class="go" href="https://www.youtube.com/watch?v=goj7BOPpmwk" target="_blank" rel="noopener">YouTubeで見る</a>
-</article>
-</div>
-<div class="dots" role="tablist"><button aria-label="1枚目" aria-current="true"></button><button aria-label="2枚目"></button><button aria-label="3枚目"></button></div>
-<div class="car-ui"><button class="prev" aria-label="前へ">‹</button><button class="pause" aria-label="自動の切りかえを止める">Ⅱ</button><button class="next" aria-label="次へ">›</button></div>
-</div>
-<!-- /videos:side -->
-</div>
-<nav class="toc" aria-label="このページの中"><a href="#videos">動画と対談</a><a href="#materials">教材</a><a href="#papers">会員の論文</a></nav>
-</div>
-</section>
-
-<section class="sec videos" id="videos" data-sec="動画と対談">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Videos</span><h2>動画と対談</h2></div><a class="link ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTubeチャンネル</a></div>
-<!-- videos:library -->
-<h3 class="v-group">JASE ウェビナー<small>11本</small></h3>
-<div class="v-grid lib">
-<a class="v-card" href="https://www.youtube.com/watch?v=oIVFj2_jKL0" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/oIVFj2_jKL0/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第13回 JASE ウェビナー　認知負荷（Cognitive load）を理解し、外科教育をより効率的に</p><time datetime="2025-02-06">2025.02.06</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=J9IHadBF4EY" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/J9IHadBF4EY/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第11回 JASE ウェビナー　外科医のパフォーマンス評価</p><time datetime="2024-11-25">2024.11.25</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=goj7BOPpmwk" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/goj7BOPpmwk/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第10回 JASE ウェビナー　ど素人から始める効率的なデータ整理</p><time datetime="2024-08-14">2024.08.14</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=a9tuavB4N1Q" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/a9tuavB4N1Q/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第9回 JASE ウェビナー　論文の書き方の基本</p><time datetime="2024-06-26">2024.06.26</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=5xZz_yPeQmY" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/5xZz_yPeQmY/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第8回 JASE ウェビナー　外科教育研究とAI 入門編</p><time datetime="2024-05-29">2024.05.29</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=1BRq5YXJkgM" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/1BRq5YXJkgM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第7回 JASE ウェビナー　シミュレーションをもっと導入しよう</p><time datetime="2024-05-01">2024.05.01</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=25TSPN6yhIo" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/25TSPN6yhIo/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第6回 JASE ウェビナー　外部資金の獲得（科研費と助成金）</p><time datetime="2024-04-15">2024.04.15</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=to55B1EYanw" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/to55B1EYanw/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第5回 JASE ウェビナー　アンケート調査の実際</p><time datetime="2024-03-23">2024.03.23</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=mnqHCkcp1KI" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/mnqHCkcp1KI/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第3回 JASE ウェビナー　忙しい外科医学教育者でもできる Systematic Review の基本</p><time datetime="2023-11-15">2023.11.15</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=Wi55BTWmDCc" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/Wi55BTWmDCc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第2回 JASE ウェビナー　Research Question と研究デザインの基本</p><time datetime="2023-08-30">2023.08.30</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=5asT8HWBDuc" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/5asT8HWBDuc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">ウェビナー</span><p>第1回 JASE ウェビナー　外科教育研究の基本</p><time datetime="2023-07-31">2023.07.31</time></a>
-</div>
-<h3 class="v-group">学術集会の講演<small>3本</small></h3>
-<div class="v-grid lib">
-<a class="v-card" href="https://www.youtube.com/watch?v=x2GKo-2xG6g" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/x2GKo-2xG6g/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">学術集会</span><p>第10回 学術集会（2023年）　McGill 外科教育スカラーシップの紹介</p><time datetime="2023-10-30">2023.10.30</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=jmUtEkXcJUc" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/jmUtEkXcJUc/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">学術集会</span><p>第10回 学術集会（2023年）　Most Impressive賞　成長が遅い修練医に対する自発的な学習意欲を生み出す教育手法</p><time datetime="2023-10-30">2023.10.30</time></a>
-<a class="v-card" href="https://www.youtube.com/watch?v=KR_vX59mxCw" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/KR_vX59mxCw/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><small>YouTube</small></div><span class="v-kind">学術集会</span><p>第10回 学術集会（2023年）　特別講演</p><time datetime="2023-10-30">2023.10.30</time></a>
-</div>
-<!-- /videos:library -->
-<p class="dm-note dm-ui" style="margin-top:28px">動画は、学会のYouTubeチャンネルにある14本を並べました。題名は、何の話か分かるように整え、人のお名前は外しています。新しい動画が出たら、tools/videos.py で足せます。本番では、これを1日1回、自動で動かす形を考えています。</p>
-<div class="v-more"><a class="btn line ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTubeチャンネルを開く</a></div>
-</div>
-</section>
-
-<section class="sec" id="materials" data-sec="教材">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Materials</span><h2>教材</h2></div></div>
-<div class="mats">
-<a class="mat" href="https://surgicaleducation.jp/smoke.html" target="_blank" rel="noopener"><div class="fill">絵の席</div><div><span class="kind-tag">解説 ↗</span><b>Surgical Smoke</b><p>エネルギーデバイスを使ったときに立ちのぼる煙と、患者や医療者の健康へのリスクの解説です（<span class="nw">2021年4月版</span>）。</p></div></a>
-<a class="mat" href="https://www.kibanken.org/fuse" target="_blank" rel="noopener"><div class="fill">絵の席</div><div><span class="kind-tag">外部サイト ↗</span><b>安全なエネルギーデバイスの使用（FUSE）</b><p>手術で使うエネルギー機器を、安全に使うための学びです。</p></div></a>
-<a class="mat" href="https://surgicaleducation.jp/simwiki.html" target="_blank" rel="noopener"><div class="fill">絵の席</div><div><span class="kind-tag">解説 ↗</span><b>SimWiki</b><p>シミュレーション教育についての解説です。</p></div></a>
-<a class="mat" href="https://www.nankodo.co.jp/g/g9784524207350/" target="_blank" rel="noopener"><div class="fill">表紙の席</div><div><span class="kind-tag">書籍 ↗</span><b>外科医の育て方―外科教育を科学する</b><p>南江堂から<span class="nw">2026年4月</span>に発売されました。外科教育を<span class="nw">科学として</span>とらえ直す本です。</p></div></a>
-</div>
-<p class="dm-note dm-ui">SimWiki は、今のサイトのどこからもリンクされていないページです。教材として載せてよいか、学会に確かめます。</p>
-</div>
-</section>
-
-<section class="sec white" id="papers" data-sec="会員の論文">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Papers</span><h2>会員の論文</h2></div></div>
-<p class="sec-lead phrase">会員が発表した外科教育の論文を、年ごとに、新しい年から載せます。いまは見本として、1人の会員の論文を入れています。</p>
-<div class="pubs">
-<h3 class="pub-yr">2026</h3>
-<ol class="pub-list">
-<li><b>Early Learning Curve of a Novice Surgeon in Robot-Assisted Pulmonary Resection: Assessment Using the Robot-Assisted Thoracic Surgery Assessment Tool (RATSAT), Derived From the Video-Assisted Thoracoscopic Surgery Assessment Tool (VATSAT)</b><span class="au">Ishido K, Fukunaga A, Poudel S, et al.</span><span class="src"><i>Cureus</i>. 2026;18(6):e111262.</span><span class="lk"><a class="ext" href="https://doi.org/10.7759/cureus.111262" target="_blank" rel="noopener">DOI </a></span></li>
-<li><b>【次世代を拓く整形外科教育】（II章）診療教育　外科医のノンテクニカルスキル</b><span class="au">石堂 敬太, 佐野 海渡, 本吉 章嵩, 内藤 善, Saseem Poudel, 平野 聡</span><span class="src"><i>整形外科</i>. 2026;77(6):541-544.</span></li>
-<li><b>Burnout as a process driver of surgical attrition: a narrative review of the path to dropout</b><span class="au">Ishido K, Sano K, Poudel S, et al.</span><span class="src"><i>Global Surgical Education</i>. 2026;5:7.</span><span class="lk"><a class="ext" href="https://doi.org/10.1007/s44186-025-00418-x" target="_blank" rel="noopener">DOI </a></span></li>
-</ol>
-<h3 class="pub-yr">2025</h3>
-<ol class="pub-list">
-<li><b>新人器械出し看護師の「見える学び」を支援する——評価ツール“SCOPE”で変わる手術室教育の可能性</b><span class="au">石堂 敬太</span><span class="src"><i>OPE nursing</i>. 2025;40(11):1149-52.</span></li>
-<li><b>Feasibility of a mutual intraoperative evaluation system for residents and attendings in Japan: a pilot single-center study</b><span class="au">Ishido K, Poudel S, Ishizuka Y, et al.</span><span class="src"><i>Global Surgical Education</i>. 2025;4:83.</span><span class="lk"><a class="ext" href="https://doi.org/10.1007/s44186-025-00396-0" target="_blank" rel="noopener">DOI </a></span></li>
-<li><b>Cultural and Organizational Resistance to Surgical Education Reform: A Narrative Review</b><span class="au">Ishido K, Poudel S, Hirano S.</span><span class="src"><i>J Surg Educ</i>. 2025;82(9):103587.</span><span class="lk"><a class="ext" href="https://doi.org/10.1016/j.jsurg.2025.103587" target="_blank" rel="noopener">DOI </a><a class="ext" href="https://pubmed.ncbi.nlm.nih.gov/40580607/" target="_blank" rel="noopener">PubMed </a></span></li>
-<li><b>Challenges faced by novice surgeons in preoperative preparation for emergency surgery: a qualitative study</b><span class="au">Ishido K, Hayashi M, Poudel S, et al.</span><span class="src"><i>Global Surgical Education</i>. 2025;4:68.</span><span class="lk"><a class="ext" href="https://doi.org/10.1007/s44186-025-00379-1" target="_blank" rel="noopener">DOI </a></span></li>
-<li><b>Developing an objective framework for scrub nurse training: A Japanese pilot study</b><span class="au">Ishido K, Tsukada M, Tazawa R, Poudel S, Motoyoshi A, Naito Z, Hirano S.</span><span class="src"><i>Journal of Perioperative Nursing</i>. 2025;38(3):8–13, s-4–s-5.</span><span class="lk"><a class="ext" href="https://doi.org/10.26550/2209-1092.1384" target="_blank" rel="noopener">DOI </a></span></li>
-<li><b>Differences in Preoperative Preparation Between Novice Surgeons and Experts: A Scoping Review</b><span class="au">Ishido K, Kiriyama K, Poudel S, Hiradate M, Kono Y, Kurashima Y, Hirano S.</span><span class="src"><i>J Surg Educ</i>. 2025;82(7):103540.</span><span class="lk"><a class="ext" href="https://doi.org/10.1016/j.jsurg.2025.103540" target="_blank" rel="noopener">DOI </a><a class="ext" href="https://pubmed.ncbi.nlm.nih.gov/40378681/" target="_blank" rel="noopener">PubMed </a></span></li>
-</ol>
-</div>
-<p class="dm-note dm-ui">北海道大学 消化器外科IIの外科教育チームが載せている論文の一覧から、移すことを考えています。この一覧には、チームの方が共著者に入っている論文も入っているため、筆頭著者が学会の会員でないものもまざります。載せる前に、会員の論文かどうかを確かめる手順を入れます。PubMed と DOI のリンクは、本当につないでいます。</p>
-</div>
-</section>
-</main>
-
-<!-- part:footer -->
-<footer class="ft" data-sec="フッター">
-<div class="wrap">
-<div>
-<a class="brand" href="index.html"><img src="img/jase_seal.png" alt=""><div><b>一般社団法人 日本外科教育学会</b><span>Japanese Association for Surgical Education</span></div></a>
-<address>〒104-0044 東京都中央区明石町9-1<br>contact@surgicaleducation.jp</address>
-</div>
-<div><h3>Site<small>サイト</small></h3><ul><li><a href="summit.html">学術集会</a></li><li><a href="workshops.html">講習会</a></li><li><a href="scholarship.html">留学奨学金</a></li><li><a href="library.html">教材と動画</a></li><li><a href="news.html">お知らせ</a></li><li><a href="about.html">学会について</a></li></ul></div>
-<div><h3>Guide<small>ご案内</small></h3><ul><li><a href="join.html">入会のご案内</a></li><li><a class="ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ </a></li><li><a href="contact.html">お問い合わせ</a></li><li><a href="#" data-todo="page">プライバシーポリシー</a></li><li><a class="ext" href="https://surgicaleducation.jp/commerce.html" target="_blank" rel="noopener">特定商取引法に基づく表記 </a></li><li><a class="ext" href="https://surgicaleducation.jp/index.html" target="_blank" rel="noopener">今の学会サイト </a></li><li><a class="ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTube </a></li></ul></div>
-</div>
-<p class="copy">© Japanese Association for Surgical Education</p>
 </footer>
-<!-- /part:footer -->
 
-<script src="site.js"></script>
-<script src="draft-tools/memo.js"></script>
+
+</div>
+</template>
+<script src="assets/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+componentDidMount() {
+this.t = setInterval(() => {
+if (this.state && this.state.paused) return;
+this.setState({ i: ((this.state && this.state.i) || 0) + 1 });
+}, 4000);
+}
+componentWillUnmount() {
+clearInterval(this.t);
+}
+renderVals() {
+// サムネイル：本番のサイトでは、youtubeId から https://img.youtube.com/vi/<youtubeId>/hqdefault.jpg を作って表示する。
+// このデザインの中では、同じ画像を取りこんだもの（/_blob/…）を thumbs に置いて使っている。
+const thumbs = {
+'oIVFj2_jKL0': 'img/8ae965f441375ecb8fc18e7014dedfde.jpg',
+'J9IHadBF4EY': 'img/98b57d720490febaffcdd73c78f30673.jpg',
+'goj7BOPpmwk': 'img/98e51ecdac75507d5d85613e1a74b5de.jpg',
+'a9tuavB4N1Q': 'img/91299afcb81dd7f669fa3fa0d4014a92.jpg',
+'5xZz_yPeQmY': 'img/9b218644d0fd2dec275e966008679789.jpg',
+'1BRq5YXJkgM': 'img/88cbe89f6a2ef25850293f412538fc8d.jpg',
+'25TSPN6yhIo': 'img/fb11b2a1945c593a0a4d0e61a4894bb9.jpg',
+'to55B1EYanw': 'img/eb43bed8d0a8ab64d4d1a97555983c8b.jpg',
+'mnqHCkcp1KI': 'img/950b4b7848c64c05aa0ece32ad79fb93.jpg',
+'Wi55BTWmDCc': 'img/8200543b587d510761aceed88991a465.jpg',
+'5asT8HWBDuc': 'img/8c8b14f484b549a5fd1e5d27ccc0180f.jpg',
+'x2GKo-2xG6g': 'img/49ad9ffe1c8a1dd4d8621280ff77a76f.jpg',
+'jmUtEkXcJUc': 'img/6d68f5b43003b1a8fa3c13192e719d62.jpg',
+'KR_vX59mxCw': 'img/92c3f3599802b838382d3ba423d5a0e7.jpg'
+};
+const thumbOf = (id) => thumbs[id] || ('https://img.youtube.com/vi/' + id + '/hqdefault.jpg');
+const raw = [
+{ no: '13', youtubeId: 'oIVFj2_jKL0', en: 'Webinar', kind: 'ウェビナー', series: '第13回 JASE ウェビナー', title: '認知負荷（Cognitive load）を理解し、外科教育をより効率的に', date: '2025.02.06' },
+{ no: '11', youtubeId: 'J9IHadBF4EY', en: 'Webinar', kind: 'ウェビナー', series: '第11回 JASE ウェビナー', title: '外科医のパフォーマンス評価', date: '2024.11.25' },
+{ no: '10', youtubeId: 'goj7BOPpmwk', en: 'Webinar', kind: 'ウェビナー', series: '第10回 JASE ウェビナー', title: 'ど素人から始める効率的なデータ整理', date: '2024.08.14' }
+];
+const n = raw.length;
+const cur = (((this.state && this.state.i) || 0) % n + n) % n;
+const slides = raw.map((s, k) => ({
+no: s.no, en: s.en, kind: s.kind, youtubeId: s.youtubeId, thumb: thumbOf(s.youtubeId), series: s.series, title: s.title, date: s.date,
+aria: s.series + '　' + s.title + 'を見る',
+op: k === cur ? '1' : '0',
+vis: k === cur ? 'visible' : 'hidden',
+hidden: k === cur ? 'false' : 'true',
+dot: k === cur ? '#D8A838' : 'rgba(244, 246, 250, 0.3)'
+}));
+const w = [
+['13', '認知負荷（Cognitive load）を理解し、外科教育をより効率的に', '2025.02.06', true, 'oIVFj2_jKL0'],
+['11', '外科医のパフォーマンス評価', '2024.11.25', false, 'J9IHadBF4EY'],
+['10', 'ど素人から始める効率的なデータ整理', '2024.08.14', false, 'goj7BOPpmwk'],
+['9', '論文の書き方の基本', '2024.06.26', false, 'a9tuavB4N1Q'],
+['8', '外科教育研究とAI 入門編', '2024.05.29', false, '5xZz_yPeQmY'],
+['7', 'シミュレーションをもっと導入しよう', '2024.05.01', false, '1BRq5YXJkgM'],
+['6', '外部資金の獲得（科研費と助成金）', '2024.04.15', false, '25TSPN6yhIo'],
+['5', 'アンケート調査の実際', '2024.03.23', false, 'to55B1EYanw'],
+['3', '忙しい外科医学教育者でもできる Systematic Review の基本', '2023.11.15', false, 'mnqHCkcp1KI'],
+['2', 'Research Question と研究デザインの基本', '2023.08.30', false, 'Wi55BTWmDCc'],
+['1', '外科教育研究の基本', '2023.07.31', false, '5asT8HWBDuc']
+];
+const webinars = w.map((r) => ({
+no: r[0], title: r[1], date: r[2],
+series: '第' + r[0] + '回 JASE ウェビナー',
+quizDisp: r[3] ? 'inline-block' : 'none',
+youtubeId: r[4], thumb: thumbOf(r[4])
+}));
+const talks = [
+{ no: '10', youtubeId: 'x2GKo-2xG6g', series: '第10回 学術集会（2023年）', title: 'McGill 外科教育スカラーシップの紹介', date: '2023.10.30' },
+{ no: '10', youtubeId: 'jmUtEkXcJUc', series: '第10回 学術集会（2023年）', title: 'Most Impressive賞　成長が遅い修練医に対する自発的な学習意欲を生み出す教育手法', date: '2023.10.30' },
+{ no: '10', youtubeId: 'KR_vX59mxCw', series: '第10回 学術集会（2023年）', title: '特別講演', date: '2023.10.30' }
+];
+return {
+slides: slides,
+toggle: () => this.setState({ paused: !(this.state && this.state.paused) }),
+toggleText: !!(this.state && this.state.paused) ? '動かす' : '止める',
+toggleLabel: !!(this.state && this.state.paused) ? '動画の自動の切りかえを再開する' : '動画の自動の切りかえを止める',
+counter: (cur + 1) + ' / ' + n,
+prev: () => this.setState({ i: ((this.state && this.state.i) || 0) + n - 1 }),
+next: () => this.setState({ i: ((this.state && this.state.i) || 0) + 1 }),
+webinars: webinars,
+talks: talks.map((v) => Object.assign({}, v, { thumb: thumbOf(v.youtubeId) }))
+};
+}
+}
+DC.keep = new RegExp("\u304a\u554f\u3044\u5408\u308f\u305b|\uff08SMOOSY\uff09\u3078|\uff08SMOOSY\uff09\u3067|\u53c2\u52a0\u3067\u304d\u308b\u4eba|\u7acb\u3061\u306e\u307c\u308b|\u30a6\u30a4\u30f3\u30af\u3042\u3044\u3061|\u3054\u8acb\u6c42|\u3068\u3057\u3066|\u306b\u3064\u3044\u3066|\u3054\u3042\u3044\u3055\u3064|(?:\\d{4}\u5e74)?\\d{1,2}\u6708\\d{1,2}\u65e5(?:\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d\u30fb\u4e88\u5b9a]+\uff09)?|\\d{1,2}\u65e5\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d]\uff09|\\d+(?:-\\d+)+|\u7b2c\\d+\u56de", "g"); DC.proseMin = 90;
+DC.mount(Component, {});
+</script>
 </body>
 </html>

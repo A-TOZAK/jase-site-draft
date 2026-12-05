@@ -2,186 +2,447 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>【デザイン案】留学奨学金｜日本外科教育学会</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="カナダのマギル大学の大学院で外科教育を学ぶ人を支える、Satoko and Richard Ingram McGill Surgical Education Scholarship のご案内です。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<!-- ロゴの帯の和文（明朝・仮置き）。使う字だけを読みこむ -->
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&text=%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E6%97%A5%E6%9C%AC%E5%A4%96%E7%A7%91%E6%95%99%E8%82%B2%E5%AD%A6%E4%BC%9A&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="draft-tools/memo.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>留学奨学金｜日本外科教育学会</title>
+<link rel="icon" href="img/e6a2cabc25a3a80f78fa31e66cca582f.png">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<style>body{background:#EEF1F5}</style>
 </head>
-<body data-page="留学奨学金">
+<body>
+<div id="app"></div>
+<template id="dc-tpl">
+<div style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; background: #EEF1F5; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em">
 
-<!-- 帯・お知らせの帯・ヘッダー・フッターは index.html から tools/parts.py で写す。ここでは直さない -->
-<!-- part:bar -->
-<!-- 下書きの帯：公開する本番では、この帯と draft-tools/ と robots の行を外す -->
-<div class="dm-bar dm-ui" data-version="v6" data-date="2026-11-07">
-<p><b>デザイン案 v6</b><span class="dm-date">2026年11月7日</span><span class="dm-warn">公式サイトではありません。申込や規程のリンクは、今の学会サイトにつないでいます。</span></p>
-<button type="button" class="dm-toggle" aria-pressed="false">気になる所をメモ<span class="dm-count"></span></button>
-</div>
-<!-- /part:bar -->
-<!-- part:notice -->
-<div class="notice" data-sec="重要なお知らせの帯" role="region" aria-label="重要なお知らせ">
-<div class="wrap"><b>重要</b><span>McGill 外科教育スカラーシップ 2027年度の募集は、2026年10月31日で締め切りました。<a href="scholarship.html">くわしく</a></span></div>
-</div>
-<!-- /part:notice -->
-<!-- part:header -->
-<!-- ロゴの帯：両側に紋章（白い方のB）、間に学会名。どちらも2026年11月7日に届いた正式なロゴ（JASE_logo3_B）から切り出した画像 -->
-<div class="banner" data-sec="ロゴの帯">
-<div class="wrap">
-<a class="lockup" href="index.html" aria-label="日本外科教育学会 トップへ">
-<img src="img/jase_seal.png" alt="日本外科教育学会の紋章">
-<img class="wordmark" src="img/jase_wordmark.png" alt="" width="389" height="56">
-<img src="img/jase_seal.png" alt="">
+
+
+<div class="jase-hd" style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; color: #1C2433; width: 100%; min-width: 0; container-type: inline-size; letter-spacing: 0.03em; position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 12px rgba(20, 30, 74, 0.10)">
+<div class="jase-hd-band" style="background: #141E4A; color: #F4F6FA">
+<div class="jase-hd-band-in" style="max-width: 1280px; margin: 0 auto; padding: 6px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; min-height: 56px; box-sizing: border-box">
+<a href="workshops.html" class="jase-hd-notice" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; min-height: 44px; color: #F4F6FA; text-decoration: none; font-size: 13px; line-height: 1.6">
+<span class="jase-hd-pill" style="background: #B00818; color: #FFFFFF; font-weight: 700; padding: 1px 10px; border-radius: 999px">受付中</span>
+<span style="word-break: auto-phrase">外科指導医のためのワークショップ（<span style="white-space: nowrap"><span style="white-space: nowrap">2027年2月20日</span>〜23日</span>）の申込を受け付けています</span>
 </a>
+<div class="jase-hd-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(8px, 1.4cqw, 12px); margin-left: auto">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(244, 246, 250, 0.6); box-sizing: border-box; color: #F4F6FA; text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap">会員マイページ</a>
+<a href="join.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: #D8A838; color: #141E4A; text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 0 0 2px rgba(216, 168, 56, 0.35)">入会のご案内</a>
 </div>
 </div>
-<header class="hd" data-sec="メニュー">
-<div class="wrap">
-<a class="mini" href="index.html" aria-label="日本外科教育学会 トップへ" tabindex="-1"><img src="img/jase_seal.png" alt=""></a>
-<nav class="gnav" aria-label="メインメニュー">
-<a href="summit.html"><b>Summit</b><span>学術集会</span></a>
-<a href="workshops.html"><b>Workshops</b><span>講習会</span></a>
-<a href="scholarship.html" aria-current="page"><b>Scholarship</b><span>留学奨学金</span></a>
-<a href="library.html"><b>Library</b><span>教材と動画</span></a>
-<a href="news.html"><b>News</b><span>お知らせ</span></a>
-<a href="about.html"><b>About</b><span>学会について</span></a>
-<a class="sp-only ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ</a>
+</div>
+<header class="jase-hd-bar" style="background: #FFFFFF">
+<div class="jase-hd-bar-in" style="max-width: 1280px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; justify-content: space-between">
+<a href="index.html" aria-label="日本外科教育学会 トップへ" class="jase-hd-logo" style="display: flex; align-items: center; gap: clamp(6px, 1.6cqw, 12px); text-decoration: none; min-height: 44px; min-width: 0; flex: 0 1 auto">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+<img src="img/8ccee2c33425c112ead936ffb0c35d6e.png" alt="日本外科教育学会 Japanese Association for Surgical Education" class="jase-hd-name" style="width: clamp(170px, 48cqw, 290px); height: auto; display: block; flex: none">
+<img src="img/9de59560fb741565592b8ca8d095014a.png" alt="" class="jase-hd-emblem" style="height: clamp(34px, 9cqw, 54px); width: auto; display: block; flex: none">
+</a>
+<details class="jase-hd-menu" style="display: none">
+<summary class="jase-hd-menu-btn"><span class="jase-hd-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="jase-hd-menu-open">メニュー</span><span class="jase-hd-menu-close">閉じる</span></summary>
+</details>
+<nav aria-label="メインメニュー" class="jase-hd-nav" style="flex: 0 1 auto; min-width: 0">
+<div class="jase-hd-nav-list" style="display: flex; flex-wrap: wrap; gap: 0 36px; justify-content: flex-end; white-space: nowrap">
+
+<a href="summit.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Summit</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学術集会</span>
+</a>
+
+<a href="workshops.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Workshops</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">講習会</span>
+</a>
+
+<a href="scholarship.html" aria-current="page" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid #D8A838">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Scholarship</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 700; color: #203070">留学奨学金</span>
+</a>
+
+<a href="library.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">Contents</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">教材・ツール</span>
+</a>
+
+<a href="news.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">News</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">お知らせ</span>
+</a>
+
+<a href="about.html" class="jase-hd-nav-item" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 0 2px; text-decoration: none; border-bottom: 3px solid transparent">
+<span class="jase-hd-nav-en" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; line-height: 1.15; color: #203070">About</span>
+<span class="jase-hd-nav-ja" style="font-size: 13px; font-weight: 400; color: #4A5262">学会<span style="white-space: nowrap">について</span></span>
+</a>
+
+</div>
+<div class="jase-hd-nav-actions" style="display: none">
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" class="jase-hd-nav-mypage">会員マイページ</a>
+<a href="join.html" class="jase-hd-nav-join">入会のご案内</a>
+</div>
 </nav>
-<div class="acts">
-<a class="btn join" href="join.html">入会のご案内</a>
-<a class="btn my" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener"><span>会員マイページ ↗</span><small>会費・参加費のお支払い</small></a>
-<button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><i></i></button>
-</div>
 </div>
 </header>
-<!-- /part:header -->
+</div>
 
-<main>
-<section class="ph" data-sec="ページの見出し">
-<div class="wrap">
-<nav class="crumb" aria-label="現在地"><a href="index.html">トップ</a><i>›</i><span>留学奨学金</span></nav>
-<div class="ph-body has-side">
-<div class="ph-main">
-<p class="ph-en">Scholarship</p>
-<h1>留学奨学金<small>Satoko and Richard Ingram McGill Surgical Education Scholarship</small></h1>
-<p class="ph-lead phrase">カナダのマギル大学の大学院で、外科教育を2年間学ぶ人を支える奨学金です。学会の活動に賛同された方の寄付で始まりました。</p>
-</div>
-<div class="car side photos" aria-roledescription="carousel" aria-label="マギル大学とモントリオールの写真">
-<div class="track">
-<article class="slide ph-photo" aria-roledescription="slide" aria-label="1枚目（全3枚）">
-<div class="bg"></div>
-<p class="kind">McGILL UNIVERSITY</p>
-<p class="ja">マギル大学のキャンパスの写真</p>
-<p class="meta">写真は、学会から使ってよいと言われたものを入れます</p>
-</article>
-<article class="slide ph-photo" aria-roledescription="slide" aria-label="2枚目（全3枚）">
-<div class="bg"></div>
-<p class="kind">MONTRÉAL</p>
-<p class="ja">モントリオールの街並みの写真</p>
-<p class="meta">写真は、学会から使ってよいと言われたものを入れます</p>
-</article>
-<article class="slide ph-photo" aria-roledescription="slide" aria-label="3枚目（全3枚）">
-<div class="bg"></div>
-<p class="kind">GRADUATE STUDY</p>
-<p class="ja">大学院の授業と研究の様子の写真</p>
-<p class="meta">写真は、学会から使ってよいと言われたものを入れます</p>
-</article>
-</div>
-<div class="dots" role="tablist"><button aria-label="1枚目" aria-current="true"></button><button aria-label="2枚目"></button><button aria-label="3枚目"></button></div>
-<div class="car-ui"><button class="prev" aria-label="前へ">‹</button><button class="pause" aria-label="自動の切りかえを止める">Ⅱ</button><button class="next" aria-label="次へ">›</button></div>
-</div>
-</div>
-<nav class="toc" aria-label="このページの中"><a href="#now">いまの募集</a><a href="#about">どんな奨学金か</a><a href="#flow">応募の流れ</a><a href="#scholars">これまでの奨学生</a><a href="#qa">留学のQ&amp;A</a></nav>
-</div>
-</section>
 
-<section class="sec" id="now" data-sec="いまの募集">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Current Call</span><h2>いまの募集</h2></div></div>
-<div class="status-band">
-<span class="st closed">締め切り</span>
-<div><b class="phrase">2027年度（<span class="nw">2027年9月入学</span>）の募集は、<span class="nw">2026年10月31日</span>で締め切りました。</b><p>次の募集は、決まりしだいお知らせします。</p></div>
-<a class="more-link" href="news.html">お知らせの一覧へ</a>
+<section aria-labelledby="sch-h" style="padding: 24px 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); justify-content: center; display: flex; flex-direction: column; gap: 16px">
+<nav aria-label="パンくずリスト" style="font-size: 13px; color: #4A5262; display: flex; gap: 8px; align-items: center"><a href="index.html" style="color: #203070; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">トップ</a><span aria-hidden="true">›</span><span>留学奨学金</span></nav>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Scholarship</div>
+<h1 id="sch-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(36px, 4cqw, 54px); line-height: 1.3; color: #203070">留学奨学金</h1>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 21px; line-height: 1.5; color: #203070; word-break: auto-phrase; text-wrap: pretty">Satoko and Richard Ingram McGill Surgical Education Scholarship</p>
+<p style="margin: 0; max-width: 34em; font-size: 16px; line-height: 1.95; text-wrap: pretty">カナダのマギル大学の大学院で、外科教育を2年間学ぶ人を支える奨学金です。モントリオールに住むイングラムご夫妻の支援で、2016年に始まりました。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px">
+<a href="#story" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">奨学金のはじまり</a>
+<a href="#now" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">いまの募集</a>
+<a href="#about" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">どんな奨学金か</a>
+<a href="https://surgicaleducation.jp/mcgill.html" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">応募の流れと書類&nbsp;↗</a>
+<a href="#scholars" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">これまでの奨学生</a>
+<a href="#qa" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #EEF1F5; color: #203070; font-size: 14px; font-weight: 500; text-decoration: none">留学のQ&amp;A</a>
+</div>
+</div>
+
+<div role="region" aria-roledescription="スライド" aria-label="マギル大学とモントリオールの写真" style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 0; box-sizing: border-box; border-radius: 20px; overflow: hidden; background: #141E4A; position: relative; isolation: isolate">
+<div style="position: relative; flex: 1 1 auto; min-height: 300px; overflow: hidden; background: #141E4A">
+<sc-for list="{{slides}}" as="s" hint-placeholder-count="5">
+<img src="{{s.src}}" alt="{{s.alt}}" aria-hidden="{{s.hidden}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{s.pos}}; display: block; transition: opacity 0.9s ease; opacity: {{s.op}}">
+</sc-for>
+</div>
+<div style="background: #141E4A; color: #F4F6FA; padding: 18px 20px 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px">
+<div aria-live="polite" style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #D8A838; text-transform: uppercase">{{capEn}}</span>
+<span style="font-size: 15px; line-height: 1.6; word-break: auto-phrase">{{capJa}}</span>
+</div>
+<div style="display: flex; align-items: center; gap: 6px">
+<button type="button" onClick="{{prev}}" aria-label="前へ" style="width: 44px; height: 44px; border: 1px solid rgba(244, 246, 250, 0.4); background: transparent; color: #F4F6FA; font-size: 20px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px">‹</button>
+<span style="min-width: 56px; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-variant-numeric: lining-nums">{{counter}}</span>
+<button type="button" onClick="{{next}}" aria-label="次へ" style="width: 44px; height: 44px; border: 1px solid rgba(244, 246, 250, 0.4); background: transparent; color: #F4F6FA; font-size: 20px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px">›</button>
+<button type="button" onClick="{{toggle}}" aria-label="{{toggleLabel}}" style="min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid rgba(244, 246, 250, 0.4); background: transparent; color: #F4F6FA; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px">{{toggleText}}</button>
+</div>
+</div>
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -22%; bottom: -24%; width: 92%; height: auto; opacity: 0.2; z-index: 2; pointer-events: none">
 </div>
 </div>
 </section>
 
-<section class="sec white" id="about" data-sec="どんな奨学金か">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">About the Scholarship</span><h2>どんな奨学金か</h2></div></div>
-<dl class="facts">
-<dt>行き先</dt><dd>マギル大学 大学院修士課程（カナダ・モントリオール）<br><a class="en more-link ext" href="https://www.mcgill.ca/surgicalandinterventionalsciences/programs/master-programs/msc-surgical-education-concentration" target="_blank" rel="noopener">M.Sc. Experimental Surgery (Thesis): Surgical Education </a></dd>
-<dt>期間</dt><dd>2年間（<span class="nw">2027年9月入学</span>、<span class="nw">2029年8月修了</span>）</dd>
-<dt>人数</dt><dd>原則1名</dd>
-<dt>支給</dt><dd>毎月の生活費と学費の全額です。学会参加などの研究補助費は、別に支給します。日本からカナダまでの渡航費は含みません。</dd>
-<dt>応募の条件</dt><dd>日本外科教育学会の<span class="nw">会員であること。</span>マギル大学の修士課程の入学条件を満たすこと。修了したあと、日本の外科教育に貢献すること。</dd>
-<dt>英語の力</dt><dd>TOEFL iBT <span class="tbd">確認中</span>、<span class="nw">IELTS 6.5 以上</span></dd>
-</dl>
-<p class="dm-note dm-ui">TOEFL の点数は、今の募集のページに86、Q&amp;Aのページに80と書かれています。どちらが正しいか、学会に確かめます。</p>
+<section id="story" aria-labelledby="story-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Our Story</div>
+<h2 id="story-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4; word-break: auto-phrase">イングラムご夫妻と、奨学金のはじまり</h2>
+<p class="jase-prose" style="margin: 0; font-size: 16px; line-height: 1.95; text-wrap: pretty">この奨学金は、カナダのモントリオールに住むイングラムご夫妻、サトコさんとリチャードさんの支援で、2016年に始まりました。ご夫妻は、日本外科教育研究会の活動に賛同してくださいました。奨学金の名前は、ご夫妻のお名前からとっています。</p>
+<p class="jase-prose" style="margin: 0; font-size: 16px; line-height: 1.95; text-wrap: pretty">奨学金のねらいは、外科教育の講義と研究を通して、外科教育の専門の知識と、教える人<span style="white-space: nowrap">として</span>の技能を身につけた人を育てることです。マギル大学の大学院で学ぶ機会をつくり、日本の外科教育の発展に貢献する人を育てます。</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.95; text-wrap: pretty">ご夫妻は、留学した奨学生の暮らしと学びも、現地で支えてこられました。</p>
+</div>
+<figure style="flex: 1 1 380px; min-width: 0; margin: 0; background: #F4F6FA; border-radius: 16px; padding: clamp(24px, 3cqw, 36px); display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #8A6A1C; text-transform: uppercase">From a Scholar</span>
+<blockquote class="jase-prose" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-size: 17px; line-height: 2; color: #1C2433; text-wrap: pretty">本留学を陰になり日向になりご支援下さっているRichard and Satoko Ingram ご夫妻には本当に家族全員でお世話になりました。看護学部の授業やシミュレーションセンターの見学や、各方面で教育に従事されている方々との面談をとりもって下さったりして、普通では会えない方々から色々な意見をうかがえることができました。</blockquote>
+<figcaption style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; font-size: 14px; color: #4A5262">
+<span>羽田智則 先生（2018年から2020年の奨学生）の体験記より</span>
+<button type="button" onClick="{{openHada}}" style="min-height: 44px; padding: 0 20px; border: 1px solid #203070; background: #FFFFFF; color: #203070; font-family: inherit; font-size: 14px; font-weight: 700; border-radius: 999px; cursor: pointer">体験記を読む</button>
+</figcaption>
+</figure>
 </div>
 </section>
 
-<section class="sec" id="flow" data-sec="応募の流れ">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">How to Apply</span><h2>応募の流れ</h2></div></div>
-<ol class="steps" style="--n:4">
-<li><b>書類を送る</b><p>英文のエッセイ、推薦状2通、英文の履歴書をメールで送ります。</p></li>
-<li><b>書類審査</b><p>書類審査を通った方に、事務局から連絡します。</p></li>
-<li><b>英語の面接</b><p>マギル大学の教授と学会の担当者が、オンラインで面接します。</p></li>
-<li><b>採用と大学院への申請</b><p>採用された方は、ご自身でマギル大学の大学院に申請します。</p></li>
-</ol>
-<div class="btns"><a class="btn navy ext" href="https://surgicaleducation.jp/mcgill.html" target="_blank" rel="noopener">募集の案内（今のサイト）</a></div>
-</div>
-</section>
-
-<section class="sec white" id="scholars" data-sec="これまでの奨学生">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Past Scholars</span><h2>これまでの奨学生</h2></div></div>
-<div class="scholars">
-<div class="scholar"><p class="yr">2016–2018</p><span class="nm">お名前は確認してから入れます</span></div>
-<div class="scholar"><p class="yr">2018–2020</p><span class="nm">お名前は確認してから入れます</span><a class="ext" href="https://surgicaleducation.jp/mcgill_past.html" target="_blank" rel="noopener">体験記を読む </a></div>
-<div class="scholar"><p class="yr">2020–2022</p><span class="nm">お名前は確認してから入れます</span></div>
-</div>
-<p class="dm-note dm-ui">今のサイトでは、2022年までの3名が載っています。それより後の奨学生がいるか、学会に確かめます。</p>
-</div>
-</section>
-
-<section class="sec" id="qa" data-sec="留学のQ&amp;A">
-<div class="wrap">
-<div class="sec-hd"><div><span class="en">Q&amp;A</span><h2>マギル大学への留学のQ&amp;A</h2></div></div>
-<div class="faq">
-<details><summary>修士課程に留学する利点は何ですか</summary><div class="a"><p>修士の学位という、形のある成果が得られます。英語を使う量が多いので、英語の力が伸びます。教員や同級生とのつながりは、帰国したあとの共同研究にも生かせます。カナダでは、修了したあとに最大3年間働ける許可を得られることも利点です。</p></div></details>
-<details><summary>留学する期間はどれくらいですか</summary><div class="a"><p>基本は2年間です。</p></div></details>
-<details><summary>講義はいつありますか</summary><div class="a"><p>秋学期（9月から12月）と冬学期（1月から4月）に開かれます。夏学期（5月と6月）に、短く集中して開かれる講義もあります。</p></div></details>
-<details><summary>講義はどのような内容ですか</summary><div class="a"><p>1つのコースは週に1回、3時間ほどで、12週から13週続きます。修了までに5コース以上を取ります。外科教育の基礎のほか、医療とAI、統計、シミュレーションの技術、英語の論文の書き方などから選べます。講義は討論が中心です。</p></div></details>
-<details><summary>大学院の研究はどのようなものですか</summary><div class="a"><p>学位論文は、文献のレビューと、自分で行う研究が基本です。2年間に2回か3回、指導教員とほかの教授の前で研究を発表し、助言を受けます。</p></div></details>
-<details><summary>英語の力はどれくらい要りますか</summary><div class="a"><p>マギル大学の大学院が求める点数は、TOEFL <span class="tbd">確認中</span>、<span class="nw">IELTS 6.5 以上</span>です。ただし、これは最低の線です。授業の討論についていくには、しっかりした英語の力が要ります。</p></div></details>
-<details><summary>ほかに応募に必要な資格や経験はありますか</summary><div class="a"><p>博士号の有無は問いません。研究の経験と、英語の原著論文を書いた経験があると望ましいです。各科の専門医に相当する、臨床の経験が必要です。</p></div></details>
-</div>
-</div>
-</section>
-</main>
-
-<!-- part:footer -->
-<footer class="ft" data-sec="フッター">
-<div class="wrap">
+<section id="now" aria-labelledby="now-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 32px">
 <div>
-<a class="brand" href="index.html"><img src="img/jase_seal.png" alt=""><div><b>一般社団法人 日本外科教育学会</b><span>Japanese Association for Surgical Education</span></div></a>
-<address>〒104-0044 東京都中央区明石町9-1<br>contact@surgicaleducation.jp</address>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Current Call</div>
+<h2 id="now-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">いまの募集</h2>
 </div>
-<div><h3>Site<small>サイト</small></h3><ul><li><a href="summit.html">学術集会</a></li><li><a href="workshops.html">講習会</a></li><li><a href="scholarship.html">留学奨学金</a></li><li><a href="library.html">教材と動画</a></li><li><a href="news.html">お知らせ</a></li><li><a href="about.html">学会について</a></li></ul></div>
-<div><h3>Guide<small>ご案内</small></h3><ul><li><a href="join.html">入会のご案内</a></li><li><a class="ext" href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener">会員マイページ </a></li><li><a href="contact.html">お問い合わせ</a></li><li><a href="#" data-todo="page">プライバシーポリシー</a></li><li><a class="ext" href="https://surgicaleducation.jp/commerce.html" target="_blank" rel="noopener">特定商取引法に基づく表記 </a></li><li><a class="ext" href="https://surgicaleducation.jp/index.html" target="_blank" rel="noopener">今の学会サイト </a></li><li><a class="ext" href="https://www.youtube.com/@JASESocial" target="_blank" rel="noopener">YouTube </a></li></ul></div>
+<div style="background: #F4F6FA; border-radius: 16px; padding: clamp(24px, 3cqw, 36px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px">
+<span style="border: 1px solid #5B6372; color: #4A5262; font-size: 13px; font-weight: 700; padding: 1px 12px; border-radius: 999px">締め切り</span>
+<span style="font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; color: #203070; word-break: auto-phrase">2027年度（<span style="white-space: nowrap">2027年9月入学</span>）の募集</span>
 </div>
-<p class="copy">© Japanese Association for Surgical Education</p>
-</footer>
-<!-- /part:footer -->
+<p style="margin: 0; font-size: 16px; line-height: 1.95; text-wrap: pretty">2027年度の募集は、<span style="white-space: nowrap"><span style="white-space: nowrap">2026年10月31日</span></span>で締め切りました。次の募集は、決まりしだいお知らせします。</p>
+</div>
+<a href="news.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #203070; color: #203070; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 999px">お知らせの一覧へ</a>
+</div>
+</div>
+</section>
 
-<script src="site.js"></script>
-<script src="draft-tools/memo.js"></script>
+<section id="about" aria-labelledby="about-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">About the Scholarship</div>
+<h2 id="about-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">募集要項</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
+<dl style="flex: 1.6 1 560px; min-width: 0; margin: 0; background: #FFFFFF; padding: 8px clamp(20px, 3cqw, 36px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 32px">
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 20px 0; border-bottom: 1px solid #DDE3EC">
+<dt style="flex: 0 0 120px; font-size: 14px; font-weight: 700; color: #203070">行き先</dt>
+<dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: 15px; line-height: 1.85"><span style="word-break: auto-phrase">マギル大学 大学院修士課程（カナダ・モントリオール）</span><br><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; color: #203070">M.Sc. Experimental Surgery (Thesis): Surgical Education</span></dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 20px 0; border-bottom: 1px solid #DDE3EC">
+<dt style="flex: 0 0 120px; font-size: 14px; font-weight: 700; color: #203070">期間</dt>
+<dd style="flex: 1 1 200px; min-width: 0; margin: 0; font-size: 15px; line-height: 1.85">2年間（<span style="white-space: nowrap">2027年9月入学</span>、<span style="white-space: nowrap">2029年8月修了</span>）</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 20px 0; border-bottom: 1px solid #DDE3EC">
+<dt style="flex: 0 0 120px; font-size: 14px; font-weight: 700; color: #203070">人数</dt>
+<dd style="flex: 1 1 200px; min-width: 0; margin: 0; font-size: 15px; line-height: 1.85">原則1名</dd>
+</div>
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 20px 0; border-bottom: 1px solid #DDE3EC">
+<dt style="flex: 0 0 120px; font-size: 14px; font-weight: 700; color: #203070">支給</dt>
+<dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: 15px; line-height: 1.85">毎月の生活費と学費の全額です。学会参加などの研究補助費は、<br>別に支給します。日本からカナダまでの渡航費は含みません。</dd>
+</div>
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 20px 0">
+<dt style="flex: 0 0 120px; font-size: 14px; font-weight: 700; color: #203070">応募の条件</dt>
+<dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: 15px; line-height: 1.85">
+<ul style="margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 10px">
+<li><a href="join.html" style="color: #203070; text-decoration: underline">日本外科教育学会の会員</a>であること</li>
+<li>マギル大学の修士課程の入学条件を満たすこと。条件は次のとおりです。
+<ul style="margin: 8px 0 0; padding: 14px 18px 14px 2em; background: #F4F6FA; border-radius: 12px; display: flex; flex-direction: column; gap: 6px">
+<li>英語の力：<span style="white-space: nowrap">TOEFL iBT 86点以上</span>で、4技能がすべて20点以上。または、<span style="white-space: nowrap">IELTS Academic 6.5以上</span></li>
+<li>医学部の成績：<span style="white-space: nowrap">GPA 3.2以上</span></li>
+<li>英文の推薦状：2通</li>
+</ul>
+<span style="display: block; margin-top: 6px; font-size: 14px; color: #4A5262">条件は変わることがあります。<a href="https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/proficiency" target="_blank" rel="noopener" style="color: #203070; text-decoration: underline">マギル大学の英語の条件（英語）&nbsp;↗</a>で、各自でお確かめください。</span></li>
+<li>大学院を修了したあと、または帰国したあとに、学会の活動に加わり、日本の外科教育に貢献すること</li>
+<li>留学中は、6か月ごとと修了の時に、A4で1枚か2枚の報告書を出すこと</li>
+<li>帰国して6か月後と1年後に、国内で行っている外科教育の活動と、これから取り組むことを、A4で1枚か2枚にまとめて報告すること</li>
+</ul>
+</dd>
+</div>
+</dl>
+<figure style="flex: 1 1 300px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="aspect-ratio: 3 / 4; overflow: hidden; background: #DDE3EC; border-radius: 16px"><img src="img/d027680cee8245f8dfd0af510f13685e.jpg" alt="マギル大学のモリス・ホールの建物" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<figcaption style="font-size: 13px; color: #4A5262">マギル大学 モリス・ホール</figcaption>
+</figure>
+</div>
+<div style="background: #F4F6FA; border-radius: 16px; padding: clamp(22px, 3cqw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<p style="margin: 0; flex: 1 1 360px; min-width: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">応募の流れ、提出する書類、審査の方法は、別のページにまとめています。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://surgicaleducation.jp/mcgill.html" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #203070; color: #FFFFFF; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px">応募の流れと書類を見る&nbsp;↗</a>
+<a href="https://www.mcgill.ca/surgicalandinterventionalsciences/programs/master-programs/msc-surgical-education-concentration" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #203070; color: #203070; font-size: 15px; font-weight: 500; text-decoration: none; border-radius: 999px">マギル大学のプログラムの案内（英語）&nbsp;↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="scholars" aria-labelledby="scholars-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Past Scholars</div>
+<h2 id="scholars-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4">これまでの奨学生</h2>
+<p style="margin: 0; max-width: 32em; font-size: 15px; line-height: 1.95; color: #4A5262; text-wrap: pretty">これまでに、この奨学金でマギル大学の大学院に学んだ方です。体験記と<span style="white-space: nowrap">ごあいさつ</span>は、ボタンを押すと開きます。<span style="white-space: nowrap">2022年</span>より後の奨学生は<span style="white-space: nowrap">[確認中]</span>です。</p>
+</div>
+<div style="flex: 1.1 1 440px; min-width: 0; aspect-ratio: 16 / 9; overflow: hidden; background: #DDE3EC; border-radius: 20px">
+<img src="img/714724d67c4a805d1e23a5cf369b6ac0.jpg" alt="マギル大学のアーツ・ビルディング" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<sc-for list="{{scholars}}" as="sc" hint-placeholder-count="3">
+<article style="background: #F4F6FA; border-radius: 16px; padding: 26px 26px 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 18px">
+<img src="{{sc.photo}}" alt="{{sc.name}}の写真" style="width: 88px; height: 88px; border-radius: 999px; object-fit: cover; display: block; flex: none; background: #DDE3EC">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1; color: #8A6A1C; font-variant-numeric: lining-nums">{{sc.period}}</div>
+<p data-jase-prose style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 20px; color: #203070">{{sc.name}} <span style="white-space: nowrap">先生</span></p>
+</div>
+</div>
+<p data-jase-prose style="margin: 0; font-size: 14px; line-height: 1.8; color: #4A5262; word-break: auto-phrase">留学した時の所属：{{sc.org}}</p>
+<p data-jase-prose style="margin: 0; font-size: 15px; line-height: 1.9; text-wrap: pretty">{{sc.lead}}</p>
+<button type="button" onClick="{{sc.open}}" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; border: 1px solid #203070; background: #FFFFFF; color: #203070; font-family: inherit; font-size: 15px; font-weight: 700; border-radius: 999px; cursor: pointer">{{sc.button}}</button>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="qa" aria-labelledby="qa-h" style="padding: clamp(40px, 4cqw, 56px) 24px 0">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 20px; padding: clamp(28px, 4cqw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.32em; color: #8A6A1C; text-transform: uppercase">Q&amp;A</div>
+<h2 id="qa-h" style="margin: 10px 0 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: clamp(28px, 3cqw, 38px); color: #203070; line-height: 1.4; word-break: auto-phrase">マギル大学への留学のQ&amp;A</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 0 56px; border-top: 1px solid #D2D9E3">
+<sc-for list="{{qa}}" as="q" hint-placeholder-count="7">
+<div style="padding: 26px 0; border-bottom: 1px solid #D2D9E3; display: flex; gap: 18px">
+<span aria-hidden="true" style="flex: none; font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1; color: #8A6A1C">Q</span>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 18px; line-height: 1.6; color: #203070; word-break: auto-phrase">{{q.q}}</h3>
+<p data-jase-prose style="margin: 0; font-size: 15px; line-height: 1.95; text-wrap: pretty">{{q.a}}</p>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<sc-if value="{{mOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 100; background: rgba(15, 24, 56, 0.72); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
+<div role="dialog" aria-modal="true" aria-labelledby="sc-modal-h" style="width: min(760px, 100%); max-height: 100%; overflow-y: auto; background: #FFFFFF; border-radius: 20px; box-sizing: border-box; padding: clamp(24px, 4cqw, 44px); display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div style="display: flex; align-items: center; gap: 18px; min-width: 0">
+<img src="{{mPhoto}}" alt="" style="width: 72px; height: 72px; border-radius: 999px; object-fit: cover; display: block; flex: none; background: #DDE3EC">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.28em; color: #8A6A1C; text-transform: uppercase">{{mKindEn}}</span>
+<h2 id="sc-modal-h" style="margin: 0; font-family: 'Shippori Mincho B1', serif; font-weight: 700; font-size: 24px; line-height: 1.4; color: #203070; word-break: auto-phrase">{{mName}}&nbsp;先生の{{mKind}}</h2>
+<span style="font-size: 14px; color: #4A5262; word-break: auto-phrase">{{mPeriod}}　{{mOrg}}</span>
+</div>
+</div>
+<button type="button" onClick="{{close}}" aria-label="閉じる" style="flex: none; width: 44px; height: 44px; border: 1px solid #D2D9E3; background: #FFFFFF; color: #203070; font-size: 22px; line-height: 1; border-radius: 999px; cursor: pointer">×</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #DDE3EC; padding-top: 20px">
+<sc-for list="{{mParas}}" as="para" hint-placeholder-count="4">
+<p data-jase-prose style="margin: 0; font-size: 15px; line-height: 2; text-wrap: pretty">{{para.text}}</p>
+</sc-for>
+</div>
+<sc-if value="{{mHasPhotos}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 14px">
+<sc-for list="{{mPhotos}}" as="ph" hint-placeholder-count="3">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="{{ph.src}}" alt="{{ph.cap}}" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 12px; background: #DDE3EC">
+<figcaption style="font-size: 13px; line-height: 1.6; color: #4A5262">{{ph.cap}}</figcaption>
+</figure>
+</sc-for>
+</div>
+</sc-if>
+<p style="margin: 0; font-size: 13px; color: #4A5262">今の学会サイトに載っている文を、原文のまま載せています。</p>
+<button type="button" onClick="{{close}}" style="align-self: flex-start; min-height: 48px; padding: 0 28px; background: #203070; color: #FFFFFF; border: 0; font-family: inherit; font-size: 15px; font-weight: 700; border-radius: 999px; cursor: pointer">閉じる</button>
+</div>
+</div>
+</sc-if>
+
+<div style="height: clamp(56px, 5cqw, 80px)"></div>
+
+
+
+<footer style="font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif; background: #0F1838; color: #F4F6FA; padding: 56px 24px 36px; width: 100%; box-sizing: border-box; position: relative; overflow: hidden; isolation: isolate; letter-spacing: 0.03em">
+<img src="img/236a66b73f04accc951535aa128c131e.svg" alt="" aria-hidden="true" style="position: absolute; right: -6%; bottom: -40%; width: min(36%, 420px); height: auto; opacity: 0.08; z-index: -1; pointer-events: none">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; gap: 20px; align-items: flex-start; flex: 1 1 360px; min-width: 0">
+<img src="img/e6a2cabc25a3a80f78fa31e66cca582f.png" alt="日本外科教育学会の紋章" style="width: 72px; height: 72px; object-fit: contain; flex: none">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Shippori Mincho B1', serif; font-size: 18px; font-weight: 700">一般社団法人 <span style="white-space: nowrap">日本外科教育学会</span></div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 16px; color: rgba(244, 246, 250, 0.8)">Japanese Association for Surgical Education</div>
+<div style="font-size: 14px; line-height: 1.8; color: rgba(244, 246, 250, 0.88); margin-top: 8px">〒<span style="white-space: nowrap">104-0044</span> 東京都中央区明石町<span style="white-space: nowrap">9-1</span></div>
+</div>
+</div>
+<nav aria-label="サイトの案内" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; font-size: 14px; flex: 0 1 420px">
+<a href="summit.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">学術集会</a>
+<a href="join.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">入会のご案内</a>
+<a href="workshops.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">講習会</a>
+<a href="https://surgicaleducation.smoosy.atlas.jp/mypage/login" target="_blank" rel="noopener" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">会員マイページ</a>
+<a href="scholarship.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">留学奨学金</a>
+<a href="contact.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center"><span><span style="white-space: nowrap">お問い合わせ</span></span></a>
+<a href="library.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center; white-space: nowrap">教材・ツール・コンテンツ</a>
+<a href="industry.html" style="color: #F4F6FA; text-decoration: none; min-height: 44px; display: flex; align-items: center">協賛のご案内</a>
+</nav>
+</div>
+<div style="border-top: 1px solid rgba(244, 246, 250, 0.18); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(244, 246, 250, 0.8)">
+<span>© Japanese Association for Surgical Education</span>
+<span style="display: flex; flex-wrap: wrap; gap: 0 20px"><a href="privacy.html#privacy" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">プライバシーポリシー</a><a href="privacy.html#tokusho" style="display: inline-flex; align-items: center; min-height: 44px; color: rgba(244, 246, 250, 0.88); text-decoration: underline">特定商取引法に基づく表記</a></span>
+</div>
+</div>
+</footer>
+
+
+</div>
+</template>
+<script src="assets/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+componentDidMount() {
+this.t = setInterval(() => {
+if (this.state && this.state.paused) return;
+this.setState({ i: ((this.state && this.state.i) || 0) + 1 });
+}, 4000);
+}
+componentWillUnmount() {
+clearInterval(this.t);
+}
+renderVals() {
+const list = [
+{ src: 'img/714724d67c4a805d1e23a5cf369b6ac0.jpg', alt: 'マギル大学のアーツ・ビルディング', en: 'McGill University', ja: 'マギル大学 アーツ・ビルディング', pos: 'center' },
+{ src: 'img/d027680cee8245f8dfd0af510f13685e.jpg', alt: 'マギル大学のモリス・ホール', en: 'McGill University', ja: 'マギル大学 モリス・ホール', pos: 'center 30%' },
+{ src: 'img/56804807156c73da299d16404adea6da.jpg', alt: 'モン・ロワイヤルから見た朝のモントリオールの街', en: 'Montréal', ja: 'モン・ロワイヤルから見た、朝のモントリオール', pos: 'center' },
+{ src: 'img/402d5c9d5db937360377561fb5b48948.jpg', alt: 'モントリオールのプラトー地区の秋の家並み', en: 'Montréal', ja: 'プラトー地区の、秋の家並み', pos: 'center' },
+{ src: 'img/947bad1e33b74d4976c400f0b937b443.jpg', alt: 'モントリオールの秋の森', en: 'Montréal', ja: 'モントリオールの秋の森', pos: 'center' }
+];
+const scholars = [
+{ id: 'tokuno', period: '2020–2022', name: '徳野純子', org: '京都大学 呼吸器外科', photo: 'img/f76ec5746dcdcba9a32d9e0e362c6481.jpg', lead: '手術のシミュレーションの研究から、外科教育を学問として一から学びたいと考え、留学しました。', button: 'ごあいさつを読む', kind: 'ごあいさつ', kindEn: 'Greeting', photos: [], paras: [
+'こんにちは、京都大学呼吸器外科所属の徳野純子です。関連病院での呼吸器外科手術の修練後、京都大学大学院で手術のシミュレーションに関する研究を行って参りました。その経緯で、日本外科教育研究会に参加し、以前から興味があった、いかに誰でも安全に行えるようにするか、いかに手術をやりやすくするか・やりやすい方法で行うか、ということについて、さらに深く勉強したくなりました。そこで、充実した設備と、外科教育に熱心なスタッフに恵まれた、北米でも随一の環境であるマギル大学のことを知り、是非ここで外科教育を学問として一から学びたいと思い、志願しました。そして、幸運にも、マギル大学大学院外科教育学修士課程で学ぶ機会を頂き、大変光栄です。',
+'これから、新専門医制度や働き方改革の影響で、若手のトレーニングや手術のやり方そのものについて、日本の外科には大きな変化が必要とされる可能性が高いと存じます。私がこれから学ぶことが、将来そこへ貢献できるように、努力したいと思います。今回の留学に際してお世話になる日本外科教育研究会、また快く送り出してくれる京都大学呼吸器外科教室に感謝し、私のご挨拶とさせて頂きます。'
+] },
+{ id: 'hada', period: '2018–2020', name: '羽田智則', org: '倉敷成人病センター', photo: 'img/24b0d8eac3abda78db4c65e725e0a735.jpg', lead: '産婦人科医として、マギル大学の外科で手術の評価を研究しました。家族6人で渡航した2年間の体験記です。', button: '体験記を読む', kind: '留学体験記', kindEn: 'Report', photos: [
+{ src: 'img/8ad03ac82999958e6313ae7a0113f63a.jpg', cap: 'トレーニングで日々使われるシミュレーター' },
+{ src: 'img/013139a8d138cacb638c0ca411ea3f8c.jpg', cap: '看護学校のシミュレーションセンターと授業の様子' },
+{ src: 'img/499875bd0a67b6368c2fa022b94eacdd.jpg', cap: '産婦人科のGrand Rounds' }
+], paras: [
+'2018年4月からカナダ・モントリオールのMcGill大学に手術教育研究の勉強のため、2年間留学させて頂きました。外科教育研究会のサポートを頂き、また、留学先でも多くの方々から、応援して頂き、助けて頂き、無事に帰国することができました。',
+'今回はその留学で感じたことの一端をご紹介できたらと思います。',
+'私は産婦人科医ですが、McGill University Health Centreの外科に所属して、外科教育研究を勉強しました。Fried教授からは興味のあること、何をやっても構わないと言って頂けましたが、いろいろに興味がありながら、何をどうしていいか分からない状況でしたので、とにかく色々なものに触れて、見て、が最初の段階でした。',
+'手術手技の評価について一緒にやる友人ができて、結局のところメインテーマは産婦人科手技と評価について研究しましたが、その間でも、Review論文を書いている友人から日本語論文（麻酔科系）を多数渡されて、全部英語に要約してくれと頼まれたり、Ta-TMEの縫合モデルを作った友人からは縫合結紮の評価をしてくれとか、Webを利用した遠隔での縫合結紮手技のコーチの一人になってみろ、だの色々なことを一緒にさせてもらいました。',
+'病院のある場所は違うのですが、McGill大学の産婦人科のGrand Roundsにも毎週木曜朝には参加し、産婦人科で行われている研究などにも触れられました。私も一度時間を頂き、50分の発表をさせてもらいました。その後から多数の先生に声をかけて頂けるようになり、また、産婦人科でやっているシミュレーショントレーニングでもレクチャーを担当することになり、発表からいろんな機会が広がりました。',
+'教育研究は大抵の日はパソコンで完結するので、研究室に来る人間はほぼおらず、毎日朝から晩まで孤独を感じる日々でもあり、英語なんて一日一言も話さない日もままあり、自己との闘いに悩む日々でもありましたが、自己を見つめなおすよい時間でもありました。',
+'妻と4人の子供（中3、中1、小5、小1）とで渡加しましたが、子供達は現地校で日々揉まれ、苦しい2年間だっただろうと父親ながら不憫に思ってもおりましたが、何より、単一民族国家である日本を離れて、マイノリティーとして多民族・異文化国家で暮らした経験は、きっと彼らの財産になっていると思ってもいます。',
+'本留学を陰になり日向になりご支援下さっているRichard and Satoko Ingram ご夫妻には本当に家族全員でお世話になりました。看護学部の授業やシミュレーションセンターの見学や、各方面で教育に従事されている方々との面談をとりもって下さったりして、普通では会えない方々から色々な意見をうかがえることができました。教育だけでなく、リーダーシップやマネジメント、リクルートについて考え方を伺えたのは参考になりました。',
+'また、モントリオールアカデミー会という日本人の留学生会にも参加し、他の学問をされに来ている方々との交流は日本でもないものであり、多くの刺激を頂きました。',
+'3月の帰国の便は前から押さえてはいたのですが、COVID19禍によって状況が急速に変わり、帰国2日前にはカナダへの入国禁止措置となり、近隣のレストランはテイクアウトのみになり、街の雰囲気が日に日に変化する中、なんとか出国できたことがラッキーでしたが、残って留学している友人たちを常に心配しています。',
+'鬱々とした日々が多かったのも事実ですが、ASE学会で星先生、倉島先生やサシーム先生と話したり、渡邊祐介先生もモントリオールまで顔を出して下さったりと、多くの先生方の心遣いのおかげで、2年間乗り切れました。カナダに住むと、日本の良さが分かり、日本に住むと、日本の暗部にも目がいきますが、結局何においても自分次第であり、視点をどこにおくかで違ってきます。この留学の経験をこれからの仕事や生活に少しでも役立てるよう、これからまた一歩ずつ前進していきたいなと思っております。'
+] },
+{ id: 'endo', period: '2016–2018', name: '遠藤悟史', org: '帝京大学ちば総合医療センター 外科', photo: 'img/9e5b4c4a4bc91794b4deb8b644850a06.png', lead: '良い外科研修と外科教育とは何かを考え続け、マギル大学の低侵襲手術（MIS）の教室で外科教育研究に取り組みました。', button: 'ごあいさつを読む', kind: 'ごあいさつ', kindEn: 'Greeting', photos: [], paras: [
+'はじめまして。帝京大学ちば総合医療センター外科の遠藤悟史です。私は医師12年目で初期研修医制度が始まった初年度の学年でした。そして初期研修から外科後期研修までは6年間亀田総合病院で研修し、その後母校である千葉大学先端応用外科に入局し外科医として研鑽して参りました。医局制度及び医局外での外科研修の両方を経験し、いずれの長所短所も見ることができ、そこで良い外科研修・外科教育とは何かをずっと考えて参りました。今回はMcGill大学のMIS (Minimally Invasive Surgery)教室で外科教育研究に従事することになり大変光栄です。日本の外科教育に貢献できる事を目指し努力して参ります。'
+] }
+];
+const openId = (this.state && this.state.open) || null;
+const m = scholars.find((s) => s.id === openId) || null;
+const n = list.length;
+const raw = (this.state && this.state.i) || 0;
+const cur = ((raw % n) + n) % n;
+const paused = !!(this.state && this.state.paused);
+return {
+slides: list.map((s, k) => ({
+src: s.src, alt: s.alt, pos: s.pos,
+op: k === cur ? '1' : '0',
+hidden: k === cur ? 'false' : 'true'
+})),
+capEn: list[cur].en,
+capJa: list[cur].ja,
+counter: String(cur + 1) + " / " + String(n),
+prev: () => this.setState({ i: raw - 1 }),
+next: () => this.setState({ i: raw + 1 }),
+toggle: () => this.setState({ paused: !paused }),
+toggleText: paused ? '動かす' : '止める',
+toggleLabel: paused ? '写真の自動の切りかえを再開する' : '写真の自動の切りかえを止める',
+scholars: scholars.map((s) => ({ period: s.period, name: s.name, org: s.org, photo: s.photo, lead: s.lead, button: s.button, open: () => this.setState({ open: s.id }) })),
+openHada: () => this.setState({ open: 'hada' }),
+close: () => this.setState({ open: null }),
+mOpen: !!m,
+mName: m ? m.name : '',
+mOrg: m ? m.org : '',
+mPeriod: m ? m.period : '',
+mPhoto: m ? m.photo : '',
+mKind: m ? m.kind : '',
+mKindEn: m ? m.kindEn : '',
+mParas: m ? m.paras.map((x) => ({ text: x })) : [],
+mPhotos: m ? m.photos : [],
+mHasPhotos: !!(m && m.photos.length),
+qa: [
+{ q: '修士課程に留学する利点は何ですか', a: '修士の学位という、形のある成果が得られます。英語を使う量が多いので、英語の力が伸びます。教員や同級生とのつながりは、帰国したあとの共同研究にも生かせます。カナダでは、修了したあとに最大3年間働ける許可を得られることも利点です。' },
+{ q: '講義はいつありますか', a: '秋学期（9月から12月）と冬学期（1月から4月）に開かれます。夏学期（5月と6月）に、短く集中して開かれる講義もあります。' },
+{ q: '講義はどのような内容ですか', a: '1つのコースは週に1回、3時間ほどで、12週から13週続きます。修了までに5コース以上を取ります。外科教育の基礎のほか、医療とAI、統計、シミュレーションの技術、英語の論文の書き方などから選べます。講義は討論が中心です。' },
+{ q: '大学院の研究はどのようなものですか', a: '学位論文は、文献のレビューと、自分で行う研究が基本です。2年間に2回か3回、指導教員とほかの教授の前で研究を発表し、助言を受けます。' },
+{ q: '英語の力はどれくらい要りますか', a: '求められる点数は、上の募集要項の「応募の条件」に載せています。ただし、これは最低の線です。北米の授業の進め方に慣れていないと、初めは授業についていくのも大変です。授業の討論についていくには、しっかりした英語の力が要ります。' },
+{ q: 'ほかに応募に必要な資格や経験はありますか', a: '博士号の有無は問いません。研究の経験と、英語の原著論文を書いた経験があると望ましいです。各科の専門医に相当する、臨床の経験が必要です。' },
+{ q: '家族と一緒に留学できますか', a: 'これまでの奨学生には、家族と一緒に渡航した方がいます。2018年から2020年の奨学生の羽田智則先生は、妻と4人の子どもと一緒にモントリオールで暮らしました。家族の渡航や滞在の手続きは[確認中]です。' },
+{ q: '子どもの学校はどうなりますか', a: '羽田先生の4人の子どもは、中学生と小学生で、現地の学校に通いました。学校の選び方や費用は[確認中]です。' },
+{ q: '家族の生活費や渡航費は支給されますか', a: '奨学金で支給するのは、毎月の生活費と学費の全額です。日本からカナダまでの渡航費は含みません。家族の分の扱いは[確認中]です。' }
+]
+};
+}
+}
+DC.keep = new RegExp("\u304a\u554f\u3044\u5408\u308f\u305b|\uff08SMOOSY\uff09\u3078|\uff08SMOOSY\uff09\u3067|\u53c2\u52a0\u3067\u304d\u308b\u4eba|\u7acb\u3061\u306e\u307c\u308b|\u30a6\u30a4\u30f3\u30af\u3042\u3044\u3061|\u3054\u8acb\u6c42|\u3068\u3057\u3066|\u306b\u3064\u3044\u3066|\u3054\u3042\u3044\u3055\u3064|(?:\\d{4}\u5e74)?\\d{1,2}\u6708\\d{1,2}\u65e5(?:\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d\u30fb\u4e88\u5b9a]+\uff09)?|\\d{1,2}\u65e5\uff08[\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5\u795d]\uff09|\\d+(?:-\\d+)+|\u7b2c\\d+\u56de", "g"); DC.proseMin = 90;
+DC.mount(Component, {});
+</script>
 </body>
 </html>

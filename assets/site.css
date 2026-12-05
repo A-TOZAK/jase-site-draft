@@ -1,0 +1,207 @@
+/*
+ * site.css（2026-12-05）
+ * すべてのページに共通の決まり。build.py が assets/site.css に写し、各ページの head で読みこむ。
+ * デザイン案のもとのファイル（*.dc.html）は要素ごとに style を書く作りなので、
+ * ここでは「文字の折り方」と「スマホの幅のヘッダー」だけを受け持つ。
+ */
+
+/* 1. 文字の折り方
+ *    語の途中で行を変えない。Chrome と Edge では、文節（BudouX）の切れ目で折る。
+ *    ほかのブラウザ（Safari など）では今までどおりの折り方になる（崩れはしない）。
+ *    line-break: strict は、行の頭に「ー」や小さい「ッ」「ャ」が来ないようにする。
+ *    「お問い合わせ」や日付などは、build.py と dc-lite.js がどのブラウザでも割れない形にして置く。 */
+body {
+  word-break: auto-phrase;
+  line-break: strict;
+}
+
+/* 字下げした手紙の本文（理事長のあいさつなど）は、どの幅でもふつうの折り方にする。
+   行が長いので、文節で折ると行の右の空きが目立つため。build.py が jase-prose-all の印をつける。 */
+.jase-prose-all { word-break: normal !important; }
+
+@media (max-width: 767px) {
+  /* 長い段落と引用（build.py が jase-prose の印をつける）は、スマホの幅ではふつうの折り方に戻す。
+     1行が20字ほどしかないため、文節で折ると行の右が大きく空き、かえって読みにくくなる。 */
+  .jase-prose { word-break: normal !important; }
+
+  /* 見出しと中身が左右に並ぶ表は、スマホの幅では縦に積む（中身の欄が細くなりすぎるため） */
+  .jase-dl-stack { grid-template-columns: minmax(0, 1fr) !important; }
+  .jase-dl-stack > dt {
+    padding: 14px 0 2px !important;
+    border-bottom: 0 !important;
+  }
+  .jase-dl-stack > dd {
+    padding: 0 0 14px !important;
+    border-top: 0 !important;  /* 見出しの上の線だけで区切る */
+  }
+}
+
+/* 2. スマホの幅（767px まで）のヘッダー
+ *    紺の帯（受付中の案内と2つのボタン）は、下へ送ると画面の外へ流れる。
+ *    上に止まるのは白いロゴの段だけで、メニューは「メニュー」のボタンで開く。
+ *    パソコンの幅では何も変わらない（メニューのボタンと、メニューの中の2つのボタンは、
+ *    要素の style で隠してある）。 */
+@media (max-width: 767px) {
+  /* ページの中のリンクで飛んだとき、見出しが上に止まるロゴの段（約60px）に隠れないようにする */
+  html { scroll-padding-top: 76px; }
+
+  /* 帯とロゴの段をまとめて上に止めていた箱を、スマホでは箱として扱わない */
+  .jase-hd { display: contents !important; }
+
+  /* 紺の帯：案内は1つの文として流し、2つのボタンは横に並べる */
+  .jase-hd-band-in {
+    padding: 8px 16px 10px !important;
+    gap: 8px !important;
+    min-height: 0 !important;
+  }
+  .jase-hd-notice {
+    display: block !important;
+    min-height: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.7 !important;
+  }
+  .jase-hd-pill {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 0 8px !important;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+  .jase-hd-actions {
+    width: 100%;
+    margin-left: 0 !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+  }
+  .jase-hd-actions > a {
+    flex: 1 1 0;
+    justify-content: center;
+    min-height: 40px !important;
+    padding: 0 12px !important;
+    font-size: 13px !important;
+  }
+
+  /* 上に止まるのは、白いロゴの段だけ */
+  .jase-hd-bar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 2px 12px rgba(20, 30, 74, 0.10);
+  }
+  .jase-hd-bar-in {
+    padding: 8px 16px !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+  }
+  .jase-hd-logo { gap: 6px !important; }
+  .jase-hd-emblem { height: clamp(28px, 8.5vw, 40px) !important; }
+  .jase-hd-name { width: clamp(140px, 44vw, 220px) !important; }
+
+  /* メニューのボタン（三本線と「メニュー」の字。開くと×と「閉じる」） */
+  .jase-hd-menu {
+    display: block !important;
+    flex: none;
+    margin-left: auto;
+  }
+  .jase-hd-menu-btn {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 56px;
+    min-height: 44px;
+    padding: 4px 6px;
+    box-sizing: border-box;
+    border: 1px solid #C9D1DE;
+    border-radius: 10px;
+    color: #203070;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .jase-hd-menu-btn::-webkit-details-marker { display: none; }
+  .jase-hd-menu-icon {
+    position: relative;
+    display: block;
+    width: 20px;
+    height: 14px;
+  }
+  .jase-hd-menu-icon > span {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    border-radius: 1px;
+    background: currentColor;
+    transition: transform 0.2s, opacity 0.2s, top 0.2s;
+  }
+  .jase-hd-menu-icon > span:nth-child(1) { top: 0; }
+  .jase-hd-menu-icon > span:nth-child(2) { top: 6px; }
+  .jase-hd-menu-icon > span:nth-child(3) { top: 12px; }
+  .jase-hd-menu[open] .jase-hd-menu-icon > span:nth-child(1) { top: 6px; transform: rotate(45deg); }
+  .jase-hd-menu[open] .jase-hd-menu-icon > span:nth-child(2) { opacity: 0; }
+  .jase-hd-menu[open] .jase-hd-menu-icon > span:nth-child(3) { top: 6px; transform: rotate(-45deg); }
+  .jase-hd-menu-close { display: none; }
+  .jase-hd-menu[open] .jase-hd-menu-open { display: none; }
+  .jase-hd-menu[open] .jase-hd-menu-close { display: inline; }
+  .jase-hd-menu[open] > .jase-hd-menu-btn { background: #EEF1F5; }
+
+  /* 開いたメニュー（ロゴの段のすぐ下に重ねて出す） */
+  .jase-hd-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - 64px);
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    padding: 4px 16px 16px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border-top: 1px solid #E3E8EF;
+    box-shadow: 0 12px 24px rgba(20, 30, 74, 0.16);
+  }
+  .jase-hd-menu[open] ~ .jase-hd-nav { display: block; }
+  .jase-hd-nav-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px !important;
+  }
+  .jase-hd-nav-item { min-height: 60px !important; }
+  .jase-hd-nav-en { font-size: 21px !important; }
+  .jase-hd-nav-actions {
+    display: flex !important;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .jase-hd-nav-actions > a {
+    flex: 1 1 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 12px;
+    box-sizing: border-box;
+    border-radius: 999px;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .jase-hd-nav-mypage {
+    border: 1px solid #203070;
+    color: #203070;
+    font-weight: 500;
+  }
+  .jase-hd-nav-join {
+    background: #D8A838;
+    color: #141E4A;
+    font-weight: 700;
+  }
+}
