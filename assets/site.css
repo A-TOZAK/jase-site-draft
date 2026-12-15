@@ -206,13 +206,13 @@ body {
   }
 }
 
-/* 3. 組織の図（学会について）（2026-12-10）
- *    学会の組織体制図（2026年11月2日にいただいた図）と同じつながりを、線で見せる。
- *    副理事長の3人は三角形でつながる。伊藤先生から磯部先生と渡邊先生へ線が分かれ、
- *    磯部先生と渡邊先生は、広報委員会を通る横の線でつながる。
+/* 3. 組織の図（学会について）（2026-12-10。12-15に理事会の図に合わせて直した）
+ *    2026年12月の理事会の「学会組織体制図」（審議1 組織図（案）の図）と同じつながりを、線で見せる。
+ *    伊藤先生から磯部先生と渡邊先生へ線が分かれ、2人は箱の間の横の線でつながる（副理事長の三角形）。
+ *    伊藤先生からの線はそのまま真下へ下り、下の段の真ん中の広報委員会につながる。
  *    幅で3通りに並べる。
- *    ・1280px から：いただいた図と同じ並べ方（理事長が真ん中、委員会は2つずつ横に並ぶ）
- *    ・1100〜1279px：副理事長の三角形は同じ。上の段は1行に並べ、委員会は副理事長の下に枝の形で縦に並べる
+ *    ・1280px から：理事会の図と同じ並べ方。上の段は理事長を真ん中に置く
+ *    ・1100〜1279px：並べ方は同じ。上の段だけ、理事長を真ん中に置かずに1行に並べる
  *    ・1099px まで（タブレットとスマホ）：伊藤先生の下から左に縦の線を引き、枝分かれの形で並べる */
 .jase-org-vp {
   display: grid;
@@ -228,7 +228,7 @@ body {
 .jase-org-c { grid-area: c; }
 .jase-org-d { grid-area: d; }
 .jase-org-e { grid-area: e; }
-.jase-org-f, .jase-org-h, .jase-org-kf { display: none; }
+.jase-org-f, .jase-org-h, .jase-org-s, .jase-org-kf { display: none; }
 .jase-org-vp .jase-org-p { width: 100% !important; }
 .jase-org-box { position: relative; z-index: 1; }
 /* 狭い幅では上の段が折り返すので、理事長の箱をいちばん下に置き、下の線が理事長から伊藤先生へつながるようにする */
@@ -310,25 +310,34 @@ body {
   .jase-org-chair { flex: 0 0 320px !important; min-width: 0 !important; }
   .jase-org-side > span { position: relative; z-index: 1; }
 
-  /* 副理事長の段：いただいた図と同じ並べ方 */
+  /* 副理事長と委員会：理事会の図と同じ並べ方。下の段の委員会5つで、列を5つに分ける。
+     磯部先生と渡邊先生の箱は、それぞれ下の委員会2つの上に置く。真ん中の列は、伊藤先生から広報委員会へ下りる線の通り道 */
   .jase-org-vp {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.72fr) minmax(0, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     grid-template-areas:
-      "p  p  p"
-      "f1 f2 f3"
-      "a  b  c"
-      "d  .  e";
+      "p  p  p  p  p"
+      "f1 f1 f2 f3 f3"
+      "a  a  .  c  c"
+      "k1 k1 .  k3 k3"
+      "d1 d2 b  e1 e2";
     max-width: none;
   }
   .jase-org-vp .jase-org-p { width: 320px !important; }
-  .jase-org-a, .jase-org-b, .jase-org-c {
-    display: flex;
-    padding: 0 20px;
-  }
+  .jase-org-a, .jase-org-c { display: flex; padding: 0 12%; }
+  .jase-org-b { display: flex; padding: 0 clamp(8px, 1vw, 16px); }  /* 委員会の箱の間は、幅に合わせて16〜32px */
   .jase-org-a > .jase-org-box, .jase-org-b > .jase-org-box, .jase-org-c > .jase-org-box { flex: 1 1 auto; }
-  .jase-org-d, .jase-org-e { padding: 0 20px; }
-  .jase-org-a::before, .jase-org-b::before, .jase-org-c::before, .jase-org-d::before,
-  .jase-org-a::after, .jase-org-b::after, .jase-org-c::after { content: none; }
+  .jase-org-d, .jase-org-e, .jase-org-kids { display: contents; }
+  .jase-org-d > .jase-org-kf { grid-area: k1; }
+  .jase-org-e > .jase-org-kf { grid-area: k3; }
+  .jase-org-d .jase-org-kid:first-child { grid-area: d1; }
+  .jase-org-d .jase-org-kid:last-child { grid-area: d2; }
+  .jase-org-e .jase-org-kid:first-child { grid-area: e1; }
+  .jase-org-e .jase-org-kid:last-child { grid-area: e2; }
+  .jase-org-kid { display: flex; padding: 0 clamp(8px, 1vw, 16px); }
+  .jase-org-kid > .jase-org-box, .jase-org-b > .jase-org-box { padding-left: 12px !important; padding-right: 12px !important; }
+  .jase-org-kid > .jase-org-box { flex: 1 1 auto; }
+  .jase-org-a::before, .jase-org-b::before, .jase-org-c::before, .jase-org-d::before, .jase-org-kid::before,
+  .jase-org-a::after, .jase-org-b::after, .jase-org-c::after, .jase-org-kid::after { content: none; }
 
   /* 伊藤先生から下りた線が横に分かれ、磯部先生と渡邊先生へ下りる。
      横の線は、伊藤先生の箱から24px下。そこから24px下りて、2人の箱の上に届く。 */
@@ -341,16 +350,48 @@ body {
   .jase-org-f2::before { left: 0; right: 0; top: 0; border-top: 1px solid #D8A838; }
   .jase-org-f3::before { left: 0; right: 50%; top: 0; border-top: 1px solid #D8A838; }
   .jase-org-f1::after, .jase-org-f3::after { left: 50%; top: 0; bottom: 0; border-left: 1px solid #D8A838; }
-  .jase-org-f2::after { left: 50%; top: -24px; height: 24px; border-left: 1px solid #D8A838; }
+  .jase-org-f2::after { content: none; }
 
-  /* 磯部先生と渡邊先生を、広報委員会を通る横の線でつなぐ（箱の後ろに引き、箱の間だけ見える） */
+  /* 伊藤先生の箱の下から、広報委員会の箱の上まで、真ん中の列をまっすぐ下りる線 */
+  .jase-org-s { display: block; position: relative; grid-column: 3; grid-row: 2 / 5; }
+  .jase-org-s::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    border-left: 1px solid #D8A838;
+  }
+
+  /* 磯部先生と渡邊先生を直接つなぐ横の線（箱の後ろに引き、2人の箱の間だけ見える） */
   .jase-org-h {
     display: block;
     grid-row: 3;
     grid-column: 1 / -1;
     align-self: center;
-    margin: 0 20%;
+    margin: 0 25%;
     border-top: 1px solid #D8A838;
+  }
+
+  /* 委員会：副理事長の箱の下から2つに分かれる線 */
+  .jase-org-kf { display: block; position: relative; height: 40px; }
+  .jase-org-kf::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    height: 20px;
+    border-left: 1px solid #D8A838;
+  }
+  .jase-org-kf::after {
+    content: "";
+    position: absolute;
+    left: 25%;
+    right: 25%;
+    top: 20px;
+    bottom: 0;
+    border: 1px solid #D8A838;
+    border-bottom: 0;
   }
 }
 
@@ -375,29 +416,4 @@ body {
   }
   .jase-org-side-l::before { left: 24px; right: 0; }
   .jase-org-side-r::before { left: 0; right: 24px; }
-
-  /* 委員会：副理事長の箱の下から2つに分かれる線（委員会の名前が1行に入るのは、この幅から） */
-  .jase-org-kf { display: block; position: relative; height: 40px; }
-  .jase-org-kf::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 0;
-    height: 20px;
-    border-left: 1px solid #D8A838;
-  }
-  .jase-org-kf::after {
-    content: "";
-    position: absolute;
-    left: calc((100% - 12px) / 4);
-    right: calc((100% - 12px) / 4);
-    top: 20px;
-    bottom: 0;
-    border: 1px solid #D8A838;
-    border-bottom: 0;
-  }
-  .jase-org-kids { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
-  .jase-org-kid { display: flex; padding: 0; }
-  .jase-org-kid > .jase-org-box { flex: 1 1 auto; padding-left: 12px !important; padding-right: 12px !important; }
-  .jase-org-kid::before, .jase-org-kid::after { content: none; }
 }
